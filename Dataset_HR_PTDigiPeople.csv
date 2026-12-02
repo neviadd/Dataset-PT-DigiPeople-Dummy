@@ -1,0 +1,999 @@
+No;EmployeeNumber;Name;Gender;Origin;Age;MaritalStatus;DistanceFromHome;EducationField;JobRole;JobLevel;TotalWorkingYears;NumCompaniesWorked;YearsAtCompany;YearsInCurrentRole;YearsSinceLastPromotion;YearsWithCurrManager;PerformanceRating;PercentSalaryHike;JobInvolvement;TeamWork;TechnicalSkill;TrainingTimesLastYear;RelationshipSatisfaction;OverTime;BusinessTravel;Dicipline
+1;1022;Eko Hidayat;Male;;41;Single;1;Business;Digital Marketing;2;8;8;6;4;0;5;3;11;3;2;4;0;1;Yes;Travel_Rarely;1
+2;1024;Jihan Firmansyah;Female;;49;Married;8;Business;Digital Marketing;2;10;1;10;7;1;7;4;23;2;3;2;3;4;No;Travel_Frequently;3
+3;1025;Eko Rahmawati Prakoso;Male;;37;Single;2;Data;Product Manager;1;7;6;0;0;0;0;3;15;2;4;3;3;2;Yes;Travel_Rarely;3
+4;1026;Mahendra Purnama;Male;;33;Married;3;Business;Business Development;1;8;1;8;7;3;0;3;11;3;4;3;3;3;Yes;Travel_Frequently;3
+5;1027;Adi Firmansyah;Male;Probolinggo;27;Married;2;Technology;Product Manager;1;6;9;2;2;2;2;3;12;3;1;2;3;4;No;Travel_Rarely;3
+6;1028;Ayu Wibowo;Female;Gresik;32;Single;2;Business;Business Analyst;1;8;0;7;7;3;6;3;13;3;4;4;2;3;No;Travel_Frequently;2
+7;1029;Kurniawan Pratama Purnama;Male;Kediri;59;Married;3;Data;Product Manager;1;12;4;1;0;0;0;4;20;4;3;1;3;1;Yes;Travel_Rarely;2
+8;1030;Cahyo Hidayat;Male;Madiun;30;Divorced;24;Business;Business Analyst;1;1;1;1;0;0;0;4;22;3;;3;2;2;No;Travel_Rarely;3
+9;1032;Joko Saputri Purnama;Male;Lamongan;38;Single;23;Business;Business Development;3;10;0;9;7;1;8;4;21;2;;3;2;2;No;Travel_Frequently;3
+10;1033;Hani Anggraini Setiawan;Female;Pasuruan;36;Married;27;Business;Digital Marketing;2;17;6;7;7;7;7;3;13;3;;3;3;2;No;Travel_Rarely;2
+11;1034;Prasetyo Santoso Wibowo;Male;Sidoarjo;35;Married;16;Data;Business Analyst;1;6;0;5;4;0;3;3;13;4;;2;5;3;No;Travel_Rarely;3
+12;1035;Lestari Ningsih Prakoso;Female;Gresik;29;Single;15;Data;Product Manager;2;10;0;9;5;0;8;3;12;2;;3;3;4;Yes;Travel_Rarely;3
+13;1036;Eka Pratama Santoso;Female;Blitar;31;Divorced;26;Business;Digital Marketing;1;5;1;5;2;4;3;3;17;3;1;3;1;4;No;Travel_Rarely;2
+14;1037;Gita Maulana;Female;Kediri;34;Divorced;19;Technology;Project Manager;1;3;0;2;2;1;2;3;11;3;2;;2;3;No;Travel_Rarely;3
+15;1038;Dwi Firmansyah;Male;Lamongan;28;Single;24;Data;Product Manager;1;6;5;4;2;0;3;3;14;2;3;;4;2;Yes;Travel_Rarely;3
+16;1039;Fajar Prakoso;Male;Malang;29;Divorced;21;Business;Business Development;3;10;1;10;9;8;8;3;11;4;2;;1;3;No;Travel_Rarely;3
+17;1040;Kurniawan Wibowo;Male;Mojokerto;32;Divorced;5;Data;Business Analyst;1;7;0;6;2;0;5;3;12;4;1;;5;4;Yes;Travel_Rarely;2
+18;1042;Cahyo Kusuma Firmansyah;Male;Kediri;22;Divorced;16;Technology;Technopreneur;1;1;1;1;0;0;0;3;13;4;4;4;2;2;Yes;Non-Travel;2
+19;1043;Dwi Santoso Hidayat;Male;Gresik;53;Married;2;Data;Business Analyst;4;31;2;25;8;3;7;;16;2;1;4;3;3;No;Travel_Rarely;3
+20;1044;Hani Ramadhan;Female;Madiun;38;Single;2;Business;Business Development;1;6;5;3;2;1;2;3;11;3;4;4;3;3;Yes;Travel_Rarely;3
+21;1045;Jihan Purnama;Female;Malang;24;Divorced;11;Business;Digital Marketing;2;5;0;4;2;1;3;3;18;4;1;3;5;4;No;Non-Travel;2
+22;1046;Citra Santoso Prakoso;Female;Blitar;36;Single;9;Technology;Digital Marketing;1;10;7;5;3;0;3;;23;2;3;1;4;2;No;Travel_Rarely;3
+23;1047;Hani Purnama;Female;Malang;34;Single;7;Technology;Project Manager;3;13;0;12;6;2;11;3;11;3;1;2;4;3;No;Travel_Rarely;3
+24;1048;Lestari Wati Ramadhan;Female;Surabaya;21;Single;15;Data;Business Analyst;1;;1;0;0;0;0;3;14;3;3;4;6;4;No;Travel_Rarely;3
+25;1049;Gita Wijaya Surya;Female;Pasuruan;34;Single;6;Data;Business Analyst;1;;2;4;2;1;3;3;11;3;2;1;2;3;No;Travel_Rarely;3
+26;1050;Dewi Wijaya;Female;Mojokerto;53;Divorced;5;Data;Product Manager;5;;4;14;13;4;8;3;11;3;3;3;3;4;No;Travel_Rarely;2
+27;1052;Hadi Pratama Prakoso;Male;Sidoarjo;32;Single;16;Data;Product Manager;1;;1;10;2;6;7;4;22;1;2;1;5;2;Yes;Travel_Frequently;3
+28;1053;Eko Kusuma Wijaya;Male;Malang;42;Married;8;Data;Business Analyst;2;10;0;9;7;4;2;3;11;3;3;2;2;4;No;Travel_Rarely;3
+29;1055;Budi Maulana;;Mojokerto;44;Married;7;Technology;Project Manager;3;24;3;22;6;5;17;3;14;2;1;4;4;4;No;Travel_Rarely;3
+30;1056;Ayu Kusnadi;;Blitar;46;Single;2;Technology;Product Manager;5;22;3;2;2;2;1;3;12;3;2;1;2;4;No;Travel_Rarely;2
+31;1060;Bella Wati Surya;;Blitar;33;Single;2;Technology;Product Manager;1;7;4;1;1;0;0;3;11;3;3;4;3;4;No;Travel_Rarely;3
+32;1061;Fajar Setiawan;;Malang;44;Married;10;Technology;Digital Marketing;2;9;2;4;2;1;3;3;13;3;4;4;5;4;Yes;Travel_Rarely;4
+33;1062;Lukman Firmansyah;Male;Pasuruan;30;Single;9;Data;Business Analyst;1;10;1;10;0;1;8;3;13;2;4;3;5;1;No;Travel_Rarely;3
+34;1066;Eko Setiawan;Male;Kediri;39;Married;5;Data;Product Manager;2;19;3;1;0;0;0;3;14;3;4;4;6;3;No;Travel_Rarely;4
+35;1068;Cahyo Santoso Wijaya;Male;Madiun;24;Married;1;Technology;Technopreneur;1;6;2;2;0;2;0;3;16;3;2;4;2;1;Yes;Travel_Rarely;2
+36;1069;Nugroho Wibowo;Male;Pasuruan;43;Divorced;2;Technology;Product Manager;1;6;1;5;3;1;4;3;12;4;4;3;3;4;No;Travel_Rarely;2
+37;1070;Cahyo Setiawan;Male;Sidoarjo;50;Married;3;Business;Digital Marketing;1;3;1;3;2;0;2;3;14;2;1;3;2;3;Yes;Travel_Rarely;3
+38;1071;Kartika Santoso;Female;;35;Married;2;Technology;Technopreneur;1;2;1;2;2;2;2;3;13;3;4;4;3;1;No;Travel_Rarely;3
+39;1073;Citra Pratama Santoso;Female;;36;Married;5;Business;Business Development;1;6;9;1;1;0;0;3;14;2;2;1;3;4;Yes;Travel_Rarely;4
+40;1074;Putri Surya;Female;;33;Married;1;Business;Business Development;2;10;2;5;3;1;3;3;19;4;3;1;3;1;No;Travel_Frequently;3
+41;1076;Gilang Ramadhan;Male;Madiun;35;Divorced;4;Data;Product Manager;1;1;1;1;0;0;0;3;12;3;3;4;3;3;No;Travel_Rarely;3
+42;1077;Putri Maulana;Female;Surabaya;27;Divorced;2;Business;Digital Marketing;1;1;1;1;0;0;0;3;13;3;4;1;6;4;No;Travel_Rarely;3
+43;1079;Joko Utama Prakoso;Male;Gresik;26;Single;25;Technology;Project Manager;1;1;1;1;0;0;1;3;12;1;1;3;2;3;No;Travel_Rarely;2
+44;1080;Kartika Purnama;Female;Madiun;27;Single;;Business;Business Analyst;3;9;1;9;8;1;7;3;15;3;4;3;0;4;No;Travel_Frequently;3
+45;1081;Hadi Ningsih Wibowo;Male;Lamongan;30;Single;;Data;Business Analyst;2;12;1;12;8;3;7;4;23;3;3;4;2;4;No;Travel_Frequently;3
+46;1082;Citra Saputra Maulana;Female;Madiun;41;Married;;Business;Business Development;5;23;1;22;15;15;8;3;12;3;2;3;0;4;No;Travel_Rarely;3
+47;1083;Maya Wijaya Hidayat;Female;Sidoarjo;34;Single;;Business;Business Analyst;2;10;0;9;5;8;7;4;20;3;2;3;2;3;No;Non-Travel;3
+48;1084;Ilham Pratama Setiawan;Male;Sidoarjo;37;Married;;Technology;Technopreneur;1;8;4;1;0;0;0;4;21;3;2;2;1;1;No;Travel_Rarely;3
+49;1085;Mahendra Ramadhan;Male;Kediri;46;Single;5;Business;Digital Marketing;2;14;4;9;6;0;8;4;21;3;1;4;4;3;Yes;Travel_Frequently;3
+50;1088;Citra Prakoso;Female;Mojokerto;35;Married;8;Business;Business Development;1;1;1;1;0;0;1;3;19;4;4;4;2;4;No;Travel_Rarely;3
+51;1092;Kartika Saputra Firmansyah;Female;Lamongan;48;Single;1;Data;Business Development;3;23;9;1;0;0;0;3;13;2;1;3;2;4;Yes;Travel_Rarely;3
+52;1094;Dwi Purnama;Male;Lamongan;28;Single;5;Technology;Business Development;1;2;1;2;2;2;2;3;13;3;3;3;3;3;Yes;Travel_Rarely;2
+53;1096;Gilang Ningsih Purnama;Male;Pasuruan;44;Divorced;1;Business;Business Analyst;2;9;5;4;3;1;3;4;21;3;2;1;2;3;Yes;Travel_Rarely;2
+54;1097;Budi Saputri Hidayat;Male;Gresik;35;Married;11;Business;Digital Marketing;3;10;;4;0;2;3;3;13;2;3;1;3;3;Yes;Non-Travel;3
+55;1098;Lukman Wati Surya;Male;Lamongan;26;Married;23;Data;Project Manager;2;5;;2;2;0;0;3;19;2;3;4;2;3;Yes;Travel_Rarely;2
+56;1099;Nugroho Ningsih Prakoso;Male;Jember;33;Single;1;Business;Digital Marketing;3;15;;15;14;8;12;3;12;3;1;4;1;3;Yes;Travel_Frequently;3
+57;1100;Dwi Kusnadi;Male;Sidoarjo;35;Married;18;Data;Project Manager;3;9;;9;8;1;8;4;22;3;2;1;3;4;No;Travel_Frequently;2
+58;1101;Lukman Wibowo;Male;Gresik;35;Married;23;Technology;Technopreneur;1;4;;2;2;2;2;3;15;3;3;1;3;3;Yes;Travel_Rarely;3
+59;1102;Cahyo Anggraini Wijaya;Male;Sidoarjo;31;Divorced;7;Business;Business Development;2;10;3;7;7;1;7;4;22;3;4;4;3;4;No;Travel_Rarely;2
+60;1103;Dewi Wibowo;Female;Kediri;37;Divorced;1;Business;Digital Marketing;2;7;1;7;5;0;7;3;18;2;1;3;2;3;No;Travel_Rarely;4
+61;1105;Lestari Wati Wibowo;Female;Kediri;32;Married;1;Data;Product Manager;2;9;1;9;8;7;8;4;22;3;1;4;3;2;Yes;Travel_Rarely;3
+62;1106;Maya Ramadhan;Female;Madiun;38;Single;29;Data;Business Analyst;2;10;1;10;3;9;9;3;11;3;4;4;2;;No;Travel_Frequently;3
+63;1107;Kurniawan Ramadhan;Male;Madiun;50;Divorced;7;Data;Business Analyst;5;29;5;27;3;13;8;3;12;2;2;3;2;;Yes;Travel_Rarely;2
+64;1108;Eko Permata Wibowo;Male;Probolinggo;59;Single;25;Technology;Product Manager;3;28;7;21;16;7;9;3;11;3;1;1;3;;No;Travel_Rarely;2
+65;1109;Ayu Wijaya Kusnadi;Female;Blitar;36;Divorced;8;Business;Digital Marketing;3;17;1;17;14;12;8;3;13;3;3;3;2;;No;Travel_Rarely;3
+66;1110;Maya Kusnadi;Female;Gresik;55;Divorced;8;Business;Business Development;4;21;2;5;0;0;2;3;14;3;4;3;2;;Yes;Travel_Rarely;3
+67;1111;Gita Ningsih Hidayat;Female;Malang;36;Single;11;Data;Business Analyst;2;6;1;6;5;0;3;3;13;2;2;2;3;3;No;Travel_Frequently;3
+68;1112;Lestari Purnama;Female;Madiun;45;Divorced;7;Data;Business Analyst;3;25;2;1;0;0;0;3;17;3;2;1;2;3;No;Travel_Rarely;3
+69;1113;Kurniawan Saputra Prakoso;Male;Lamongan;35;Married;1;Technology;Project Manager;1;5;4;3;2;1;2;3;13;3;2;1;;4;No;Travel_Frequently;2
+70;1114;Joko Ramadhan;Male;Kediri;36;Married;9;Business;Business Development;1;2;0;1;0;0;0;3;17;2;4;3;;1;Yes;Travel_Rarely;2
+71;1115;Lestari Setiawan;Female;Blitar;59;Single;1;Business;Business Analyst;2;20;7;4;3;1;3;3;11;2;1;3;;4;No;Travel_Frequently;2
+72;1116;Dewi Ningsih Santoso;Female;Malang;29;Married;2;Technology;Product Manager;1;6;0;5;4;0;4;4;23;3;3;2;;4;No;Travel_Rarely;3
+73;1117;Joko Firmansyah;Male;Lamongan;31;Single;1;Business;Business Analyst;1;1;1;1;1;1;0;3;17;3;3;2;4;2;No;Travel_Rarely;3
+74;1120;Nadia Wijaya;Female;Surabaya;32;Married;1;Business;Digital Marketing;2;10;1;10;4;0;9;3;17;3;2;2;3;2;No;Travel_Rarely;3
+75;1121;Kurniawan Prakoso;Male;Blitar;36;Married;6;Technology;Product Manager;1;5;3;1;0;;0;3;12;4;2;4;3;2;No;Travel_Rarely;3
+76;1124;Joko Wati Surya;Male;Jember;31;Single;8;Data;Business Analyst;2;11;1;11;7;;8;4;23;3;3;4;2;4;No;Travel_Rarely;3
+77;1125;Dwi Saputra Maulana;Male;Malang;35;Single;1;Technology;Product Manager;2;16;0;15;13;;8;3;14;2;3;1;2;2;No;Travel_Rarely;3
+78;1126;Joko Wijaya;Male;Mojokerto;45;Married;6;Technology;Product Manager;3;17;4;0;0;;0;3;14;3;4;1;3;2;Yes;Travel_Rarely;4
+79;1127;Citra Saputri Maulana;Female;;37;Single;7;Data;Technopreneur;3;16;4;5;2;0;2;3;13;3;1;3;3;1;No;Travel_Rarely;4
+80;1128;Gilang Maulana;Male;;46;Divorced;5;Business;Business Development;2;16;8;4;2;0;2;4;22;3;2;2;2;4;Yes;Travel_Rarely;3
+81;1131;Dwi Rahmawati Purnama;Male;;30;Married;1;Data;Business Analyst;2;10;1;10;8;3;0;3;12;2;4;4;1;3;Yes;Travel_Rarely;2
+82;1132;Kurniawan Wijaya;Male;;35;Single;1;Business;Business Development;1;6;1;6;4;0;4;3;18;2;2;3;3;1;No;Travel_Rarely;3
+83;1133;Hani Kusuma Ramadhan;Female;Pasuruan;55;Married;1;Data;Technopreneur;3;24;3;1;0;1;0;3;14;3;1;4;4;4;No;Travel_Rarely;3
+84;1135;Indah Ningsih Surya;Female;Probolinggo;38;Divorced;6;Technology;Business Analyst;2;17;7;13;11;1;9;3;12;1;2;4;3;4;Yes;Non-Travel;3
+85;1136;Budi Santoso Maulana;Male;Kediri;34;Married;1;Business;Business Analyst;2;5;1;5;2;1;3;3;15;3;1;2;2;3;No;Travel_Rarely;3
+86;1137;Eko Santoso;Male;Gresik;56;Single;7;Technology;Technopreneur;3;37;4;6;4;0;2;3;11;1;4;4;3;1;No;Travel_Rarely;2
+87;1138;Fitri Santoso Ramadhan;Female;Pasuruan;23;Divorced;2;Technology;Project Manager;1;3;3;0;0;0;0;3;13;3;3;1;3;3;No;Travel_Rarely;3
+88;1140;Putri Prakoso;;Lamongan;51;Married;9;Data;Business Analyst;1;10;3;4;2;0;3;4;23;3;4;4;4;2;No;Travel_Rarely;3
+89;1143;Dwi Wijaya Firmansyah;;Sidoarjo;30;Married;2;Data;Business Analyst;2;11;1;11;10;10;8;3;19;2;3;4;3;1;No;Travel_Rarely;3
+90;1148;Adi Wijaya;;Probolinggo;46;Single;9;Business;Business Development;3;9;1;9;8;4;7;3;16;2;3;4;3;4;No;Travel_Rarely;3
+91;1150;Eka Wibowo;;Blitar;40;Married;1;Data;Business Development;4;22;1;22;3;11;11;4;22;2;3;2;3;4;No;Travel_Frequently;2
+92;1152;Hani Saputri Surya;Female;Malang;51;Single;21;Business;;2;11;0;10;7;1;0;4;22;3;3;4;2;4;Yes;Travel_Rarely;1
+93;1154;Kurniawan Firmansyah;Male;Mojokerto;30;Divorced;4;Business;;2;11;1;11;8;2;7;3;12;2;3;2;4;2;Yes;Travel_Rarely;2
+94;1156;Hadi Surya;Male;Sidoarjo;46;Married;1;Business;;3;21;2;10;9;9;5;3;13;2;3;1;5;3;Yes;Travel_Frequently;2
+95;1157;Prasetyo Wati Setiawan;Male;Jember;32;Single;6;Business;;2;12;1;11;8;5;7;3;16;3;2;3;0;1;No;Travel_Rarely;3
+96;1158;Ayu Hidayat;Female;Pasuruan;54;Married;2;Business;Business Analyst;;16;9;4;3;0;3;3;12;3;1;3;5;1;No;Travel_Rarely;1
+97;1160;Dwi Wibowo;Male;Kediri;24;Married;3;Technology;Business Development;;4;0;3;2;0;2;4;21;3;1;3;2;1;No;Travel_Rarely;2
+98;1161;Citra Surya;Female;Blitar;28;Married;4;Business;Business Development;;5;1;5;4;0;4;3;15;3;2;3;3;2;No;Non-Travel;4
+99;1162;Hani Ningsih Ramadhan;Female;Jember;58;Single;10;Data;Product Manager;;38;0;37;10;1;8;3;13;3;4;3;1;3;No;Travel_Rarely;2
+100;1163;Ilham Utama Prakoso;Male;Gresik;44;Married;23;Data;Business Analyst;;17;4;3;2;1;2;3;12;3;2;2;3;3;No;Non-Travel;4
+101;1164;Lestari Wibowo;Female;Pasuruan;37;Divorced;6;Technology;Product Manager;1;7;4;3;2;0;2;4;22;3;3;1;3;4;Yes;Travel_Rarely;3
+102;1165;Lukman Prakoso;Male;Probolinggo;32;Single;1;Business;Business Development;1;1;1;1;0;0;0;;13;3;4;1;2;4;No;Travel_Rarely;3
+103;1166;Eko Utama Wijaya;Male;Kediri;20;Single;6;Business;Digital Marketing;1;1;1;1;0;1;0;;18;2;4;4;5;2;Yes;Travel_Frequently;3
+104;1167;Hani Ningsih Surya;Female;Mojokerto;34;Single;6;Technology;Technopreneur;2;16;1;16;13;2;10;;14;3;1;3;3;3;No;Travel_Rarely;3
+105;1171;Bella Saputra Prakoso;Female;Mojokerto;37;Divorced;2;Data;Product Manager;2;17;5;1;0;0;0;;14;2;3;4;2;4;No;Non-Travel;4
+106;1172;Prasetyo Firmansyah;Male;Blitar;59;Married;2;Business;Business Analyst;5;30;9;3;2;2;2;4;21;2;3;4;3;4;No;Non-Travel;3
+107;1173;Dewi Santoso Wijaya;Female;Kediri;50;Married;1;Data;Business Analyst;5;;3;8;3;0;7;3;19;3;1;2;1;1;Yes;Travel_Frequently;2
+108;1175;Dwi Wijaya;Male;Pasuruan;25;Single;5;Technology;Technopreneur;2;;1;6;4;0;3;3;11;2;3;3;1;4;Yes;Travel_Rarely;3
+109;1177;Joko Setiawan;Male;Mojokerto;25;Married;7;Data;Technopreneur;1;;1;2;2;2;1;3;11;2;4;4;2;3;No;Travel_Rarely;3
+110;1179;Eko Permata Hidayat;Male;Jember;22;Single;15;Technology;Digital Marketing;1;;1;0;0;0;0;3;15;3;2;4;5;3;No;Travel_Rarely;3
+111;1180;Budi Wijaya;Male;Surabaya;51;Single;1;Business;Digital Marketing;3;;3;13;12;12;8;4;20;2;1;1;1;3;No;Travel_Frequently;2
+112;1182;Kurniawan Anggraini Purnama;Male;Malang;34;Single;7;Business;Business Analyst;2;9;1;9;7;0;6;4;24;1;1;3;3;4;Yes;Travel_Frequently;3
+113;1184;Fitri Firmansyah;;Madiun;54;Single;26;Technology;Technopreneur;4;23;2;5;3;4;4;3;12;4;4;4;3;3;Yes;Non-Travel;3
+114;1185;Lestari Wijaya Purnama;;Sidoarjo;24;Married;18;Business;Digital Marketing;1;6;0;5;3;1;2;3;12;3;2;3;2;3;No;Travel_Rarely;3
+115;1188;Gita Anggraini Setiawan;;Jember;34;Divorced;6;Technology;Business Analyst;2;12;6;1;0;0;0;3;15;2;3;2;3;3;No;Travel_Rarely;3
+116;1190;Gita Purnama;;Probolinggo;37;Single;3;Technology;Project Manager;3;12;2;5;3;1;3;3;12;3;3;4;3;1;No;Travel_Rarely;3
+117;1191;Gita Permata Wijaya;Female;Kediri;34;Single;5;Technology;Technopreneur;3;14;2;11;10;5;8;3;12;2;3;1;6;4;No;Travel_Rarely;3
+118;1192;Eka Rahmawati Prakoso;Female;Pasuruan;36;Married;11;Data;Business Development;3;10;0;9;7;2;8;3;14;3;2;4;6;3;No;Travel_Frequently;3
+119;1193;Dewi Surya;Female;Malang;36;Divorced;3;;Project Manager;1;7;5;1;0;0;0;4;22;3;1;4;2;1;No;Travel_Rarely;3
+120;1195;Eka Surya;Female;Jember;43;Married;26;;Business Analyst;4;25;1;25;12;4;12;3;12;3;3;4;3;4;Yes;Travel_Frequently;4
+121;1196;Kartika Rahmawati Kusnadi;Female;Gresik;30;Divorced;23;;Business Analyst;1;10;1;10;7;0;9;4;25;1;1;3;2;3;No;Travel_Frequently;2
+122;1198;Fajar Utama Wibowo;Male;Pasuruan;33;Married;22;;Digital Marketing;2;8;0;7;7;0;7;3;13;3;3;2;2;1;No;Non-Travel;4
+123;1200;Joko Wijaya Surya;Male;Surabaya;56;Married;14;;Project Manager;1;7;9;5;4;4;3;3;18;3;2;2;2;1;Yes;Travel_Rarely;3
+124;1201;Hadi Hidayat;Male;Mojokerto;51;Single;6;Business;Technopreneur;5;23;7;20;18;15;15;3;13;3;1;3;5;3;No;Travel_Rarely;3
+125;1202;Lestari Wijaya Kusnadi;Female;Probolinggo;31;Married;6;Business;Business Development;2;12;4;7;7;7;7;3;18;1;2;3;3;2;Yes;Travel_Rarely;2
+126;1203;Ayu Purnama;Female;Jember;26;Married;6;Data;Product Manager;1;5;1;5;4;4;3;3;19;2;3;2;3;3;No;Travel_Rarely;2
+127;1204;Ilham Kusuma Surya;Male;Gresik;58;Married;;Business;Business Development;3;40;1;40;10;15;6;3;12;3;4;4;3;4;No;Travel_Rarely;2
+128;1206;Prasetyo Pratama Maulana;Male;Lamongan;19;Single;;Technology;Technopreneur;1;0;1;0;0;0;0;3;19;3;4;3;2;4;Yes;Travel_Rarely;2
+129;1207;Gita Prakoso;Female;Madiun;22;Married;;Technology;Project Manager;1;3;0;2;1;2;1;3;14;3;3;4;2;3;No;Travel_Rarely;3
+130;1210;Indah Maulana;Female;Pasuruan;49;Married;;Technology;Project Manager;2;16;1;15;11;5;11;3;14;3;3;1;2;3;No;Travel_Rarely;2
+131;1211;Hani Santoso Santoso;Female;Probolinggo;43;Single;28;Business;Business Analyst;1;18;4;3;2;1;2;3;12;4;2;3;2;4;No;Travel_Frequently;3
+132;1212;Putri Santoso Wibowo;Female;Lamongan;50;Single;12;Data;Business Analyst;3;16;4;2;2;2;1;3;11;3;3;;3;4;No;Travel_Frequently;3
+133;1215;Eka Wijaya Kusnadi;Female;Kediri;31;Married;20;Data;Product Manager;2;4;3;2;2;2;2;3;11;1;2;;2;3;Yes;Travel_Rarely;3
+134;1216;Eko Santoso Wibowo;Male;Pasuruan;41;Divorced;9;Data;Technopreneur;3;12;3;9;7;0;7;3;13;3;3;;2;3;Yes;Travel_Rarely;3
+135;1217;Cahyo Permata Purnama;Male;Mojokerto;26;Married;25;Data;Product Manager;1;8;1;8;7;5;7;4;23;3;3;;3;4;No;Travel_Rarely;3
+136;1218;Ilham Firmansyah;Male;Lamongan;36;Divorced;6;Technology;Project Manager;2;7;6;3;2;0;1;4;20;3;2;2;0;4;No;Travel_Rarely;3
+137;1219;Gilang Wijaya Ramadhan;Male;Kediri;51;Single;8;Business;Business Development;3;18;2;4;2;0;3;3;15;1;1;4;2;4;No;Travel_Frequently;3
+138;1220;Nugroho Ramadhan;Male;Madiun;39;Married;4;Technology;Project Manager;2;17;4;15;11;5;9;3;14;2;4;3;1;3;No;Travel_Rarely;4
+139;1221;Nugroho Wijaya Kusnadi;Male;Lamongan;25;Married;28;Data;Business Development;2;6;2;2;2;2;2;3;18;2;1;3;3;4;No;Travel_Rarely;3
+140;1224;Eko Utama Ramadhan;Male;Pasuruan;30;Married;9;Technology;Digital Marketing;2;12;0;11;9;4;7;3;19;3;3;4;2;4;Yes;Travel_Rarely;1
+141;1225;Ayu Anggraini Firmansyah;Female;Probolinggo;32;Single;9;Business;Business Development;1;10;7;5;4;0;4;4;22;3;1;1;2;1;No;Travel_Rarely;4
+142;1226;Citra Pratama Wibowo;Female;Lamongan;45;Single;29;Business;Business Analyst;1;9;5;6;5;0;3;;13;3;3;4;2;2;No;Travel_Rarely;2
+143;1228;Eko Santoso Santoso;Male;Jember;38;Single;3;Technology;Product Manager;2;19;3;3;2;2;2;;20;3;4;3;2;2;Yes;Travel_Rarely;3
+144;1231;Gilang Setiawan;Male;Sidoarjo;30;Single;18;Technology;Product Manager;1;5;1;5;4;0;4;3;14;3;1;3;4;3;No;Travel_Rarely;2
+145;1233;Mahendra Santoso Wijaya;Male;Lamongan;32;Divorced;9;Business;Digital Marketing;2;9;0;8;7;0;7;3;17;1;4;4;2;4;No;Travel_Frequently;4
+146;1234;Hadi Kusuma Setiawan;Male;Gresik;30;Divorced;5;Data;Business Analyst;1;8;5;3;2;2;2;3;14;3;4;1;;4;No;Travel_Rarely;3
+147;1235;Adi Rahmawati Ramadhan;Male;Jember;30;Single;2;Business;Business Development;1;6;0;5;3;1;2;3;13;2;2;4;;4;No;Travel_Rarely;3
+148;1237;Putri Wijaya;Female;Lamongan;41;Divorced;10;Business;Digital Marketing;4;21;4;7;6;7;7;3;13;2;4;1;;2;No;Travel_Frequently;2
+149;1238;Lukman Purnama;Male;Blitar;41;Married;9;Data;Product Manager;1;7;2;5;0;1;4;4;21;3;3;1;;4;No;Travel_Rarely;3
+150;1239;Ayu Ramadhan;Female;Probolinggo;19;Single;3;Data;Business Development;1;1;1;1;0;0;0;3;14;3;2;2;3;4;No;Travel_Rarely;3
+151;1240;Ayu Permata Wibowo;Female;Kediri;40;Divorced;26;Business;Digital Marketing;2;20;1;20;7;2;13;3;11;3;2;2;2;1;No;Travel_Frequently;3
+152;1241;Lukman Rahmawati Hidayat;Male;Jember;35;Married;1;Business;Business Development;3;10;1;10;8;0;6;3;13;3;3;2;3;1;No;Travel_Rarely;3
+153;1242;Mahendra Wijaya;Male;Lamongan;53;Married;6;Business;Digital Marketing;2;13;2;7;;4;5;4;20;3;2;3;3;4;Yes;Travel_Rarely;1
+154;1243;Indah Firmansyah;Female;Lamongan;45;Divorced;9;Business;Digital Marketing;2;20;8;17;;0;15;3;18;3;2;2;2;3;No;Travel_Rarely;1
+155;1244;Indah Permata Kusnadi;Female;Jember;32;Single;8;Data;Product Manager;3;9;1;9;;3;7;3;14;3;2;4;2;4;No;Travel_Frequently;3
+156;1245;Ilham Setiawan;Male;Mojokerto;29;Married;1;Data;Business Analyst;2;10;1;10;;0;9;3;13;3;4;3;1;1;No;Non-Travel;3
+157;1246;Nugroho Utama Santoso;Male;Probolinggo;51;Married;7;Data;Product Manager;2;10;2;1;0;0;0;3;17;2;2;3;2;3;No;Travel_Rarely;3
+158;1248;Lestari Surya;Female;Gresik;58;Married;9;Data;Product Manager;1;9;4;1;0;0;0;4;20;2;2;2;3;2;Yes;Travel_Rarely;2
+159;1249;Nadia Kusnadi;Female;Malang;40;Married;4;Technology;Product Manager;3;15;7;12;11;2;;3;11;2;3;4;2;1;No;Travel_Rarely;2
+160;1250;Nugroho Pratama Setiawan;Male;Sidoarjo;34;Married;2;Technology;Project Manager;1;6;6;4;3;1;;3;18;3;3;3;3;4;No;Travel_Frequently;3
+161;1251;Mahendra Surya;Male;Madiun;22;Married;19;Technology;Digital Marketing;1;2;1;2;2;2;;4;24;3;3;4;6;1;No;Travel_Rarely;3
+162;1252;Lukman Rahmawati Purnama;Male;Madiun;27;Divorced;9;Business;Business Analyst;1;6;6;2;2;2;;3;18;3;4;2;1;4;No;Non-Travel;1
+163;1254;Hadi Wibowo;Male;Malang;28;Married;21;Business;Business Development;1;5;1;5;2;0;;3;11;3;3;4;2;3;No;Travel_Rarely;1
+164;1255;Maya Saputra Purnama;Female;Probolinggo;57;Divorced;24;Business;Digital Marketing;3;12;3;5;3;1;4;3;16;4;3;4;2;2;Yes;Travel_Rarely;1
+165;1256;Kartika Santoso Maulana;Female;Probolinggo;27;Divorced;3;Data;Business Analyst;1;1;1;1;1;0;1;3;15;2;3;3;2;4;Yes;Non-Travel;2
+166;1257;Kurniawan Santoso;Male;;50;Single;11;Data;Product Manager;5;21;3;5;4;4;4;3;15;3;3;2;5;2;No;Travel_Rarely;3
+167;1258;Fajar Hidayat;Male;;41;Divorced;14;Business;Business Development;1;13;4;9;8;1;8;3;12;3;1;3;2;1;No;Travel_Rarely;3
+168;1259;Jihan Wijaya;Female;;30;Married;5;Business;Business Development;3;12;2;10;9;7;4;3;12;3;2;4;2;3;No;Travel_Rarely;3
+169;1260;Cahyo Utama Purnama;Male;;38;Single;1;Technology;Project Manager;2;12;4;8;3;0;7;4;22;2;1;4;2;3;No;Travel_Rarely;4
+170;1263;Gilang Purnama;Male;Probolinggo;32;Single;6;Business;Business Analyst;1;8;3;5;4;1;4;4;20;3;3;3;2;1;No;Travel_Rarely;3
+171;1264;Fajar Wijaya;Male;Lamongan;27;Married;17;Business;Business Analyst;1;6;0;5;2;1;1;3;16;3;3;2;3;4;Yes;Travel_Rarely;2
+172;1265;Budi Setiawan;Male;Jember;19;Single;1;Data;Product Manager;1;1;0;0;0;0;0;4;21;1;3;1;5;1;No;Travel_Frequently;4
+173;1267;Fajar Pratama Ramadhan;;Mojokerto;36;Single;3;Business;Business Development;1;13;4;8;7;7;2;3;12;3;4;2;3;3;No;Travel_Frequently;2
+174;1268;Cahyo Kusuma Surya;;Surabaya;30;Divorced;9;Data;Business Development;2;12;1;12;9;6;10;3;11;3;3;1;4;3;No;Non-Travel;3
+175;1269;Prasetyo Rahmawati Santoso;;Malang;45;Divorced;4;Data;Product Manager;2;9;4;5;4;0;3;3;11;3;3;1;3;1;Yes;Travel_Rarely;4
+176;1270;Adi Rahmawati Santoso;;Surabaya;56;Divorced;8;Technology;Technopreneur;1;19;4;2;2;2;2;3;18;3;3;1;3;3;Yes;Travel_Rarely;3
+177;1273;Dwi Saputra Wijaya;Male;Madiun;33;Single;2;Technology;Business Analyst;1;4;0;3;1;0;2;3;14;3;3;4;2;1;No;Travel_Rarely;4
+178;1275;Indah Kusnadi;Female;Lamongan;19;Single;2;Data;Product Manager;1;1;1;1;0;1;0;4;22;2;2;4;3;3;No;Travel_Rarely;2
+179;1277;Nugroho Surya;Male;Probolinggo;46;Divorced;1;Technology;Product Manager;3;24;1;24;13;15;7;4;25;3;2;1;2;3;No;Travel_Rarely;3
+180;1278;Mahendra Ningsih Kusnadi;Male;Surabaya;38;Single;9;Data;Digital Marketing;1;2;1;2;2;2;1;3;12;3;3;4;3;3;No;Travel_Rarely;3
+181;1279;Bella Pratama Prakoso;Female;Mojokerto;31;Married;12;Technology;Product Manager;1;7;8;4;2;0;2;4;23;3;3;4;0;3;Yes;Travel_Rarely;3
+182;1280;Prasetyo Saputra Santoso;Male;Kediri;34;Single;27;Technology;Product Manager;1;9;2;3;2;1;2;3;15;3;4;2;3;4;No;Travel_Rarely;3
+183;1281;Fajar Ramadhan;Male;Pasuruan;41;Single;20;Data;Business Analyst;1;4;1;4;3;0;2;4;22;3;2;2;5;4;Yes;Travel_Rarely;2
+184;1282;Dewi Kusnadi;Female;Gresik;50;Married;1;Business;Business Development;1;5;2;3;2;0;2;3;15;2;3;3;2;4;No;Travel_Rarely;2
+185;1283;Maya Firmansyah;Female;Kediri;53;Divorced;13;Technology;Project Manager;2;5;1;4;2;1;3;3;11;4;4;1;3;3;No;Travel_Rarely;3
+186;1285;Fitri Hidayat;Female;Sidoarjo;33;Married;14;Data;Product Manager;1;8;1;8;7;1;6;3;13;3;4;2;5;4;No;Travel_Rarely;3
+187;1286;Kurniawan Rahmawati Santoso;Male;Jember;40;;4;Business;Business Development;5;21;1;20;8;9;9;3;14;3;4;3;2;2;No;Travel_Rarely;3
+188;1288;Fajar Ningsih Hidayat;Male;Gresik;55;;14;Data;Product Manager;5;36;8;24;15;2;15;3;11;4;3;2;3;4;No;Travel_Rarely;3
+189;1289;Lestari Kusuma Santoso;Female;Sidoarjo;34;Married;2;Business;Business Development;2;10;1;10;9;1;9;3;17;2;4;3;2;3;No;Travel_Frequently;2
+190;1291;Eko Surya;Male;Gresik;51;Single;;Technology;Project Manager;4;21;3;7;7;1;0;3;18;3;4;2;6;3;No;Travel_Rarely;3
+191;1292;Ilham Anggraini Santoso;Male;Madiun;52;Married;;Business;Digital Marketing;5;34;0;33;18;11;9;3;14;2;3;3;5;1;No;Travel_Rarely;3
+192;1293;Jihan Maulana;Female;Probolinggo;27;Single;;Technology;Project Manager;1;7;1;7;7;0;3;3;16;3;4;2;2;4;No;Travel_Rarely;2
+193;1294;Nugroho Santoso Surya;Male;Pasuruan;35;Married;;Business;Project Manager;2;8;3;1;0;0;1;3;13;2;2;3;1;1;Yes;Travel_Rarely;3
+194;1295;Eka Kusnadi;Female;Surabaya;43;Divorced;7;Data;Project Manager;1;7;4;5;4;2;2;3;14;4;4;4;3;4;No;Non-Travel;4
+195;1296;Budi Purnama;Male;Lamongan;45;Married;2;Data;Business Development;4;22;9;20;8;11;8;4;23;2;1;4;1;4;No;Non-Travel;3
+196;1297;Gilang Wijaya Kusnadi;Male;Gresik;37;Married;21;Business;Business Development;1;8;1;8;7;1;7;3;12;4;2;1;3;1;Yes;Travel_Rarely;2
+197;1298;Hadi Purnama;Male;Probolinggo;35;Single;2;Business;Digital Marketing;2;10;5;6;2;1;2;3;11;3;2;2;5;4;No;Travel_Frequently;3
+198;1299;Kartika Rahmawati Ramadhan;;Malang;42;Divorced;21;Data;Business Analyst;2;11;2;5;3;0;2;3;16;3;3;3;5;2;No;Non-Travel;3
+199;1301;Hadi Rahmawati Santoso;;Surabaya;38;Married;2;Business;Business Development;2;14;9;1;0;0;0;3;14;3;4;3;3;2;No;Travel_Rarely;3
+200;1303;Budi Anggraini Firmansyah;;Blitar;38;Married;29;Data;Product Manager;2;9;3;7;7;1;7;3;18;3;4;4;3;1;No;Travel_Rarely;1
+201;1304;Kurniawan Maulana;;Mojokerto;27;Married;1;Business;Digital Marketing;2;6;5;2;2;2;0;3;19;2;3;1;1;3;No;Travel_Frequently;3
+202;1306;Kartika Permata Kusnadi;Female;Pasuruan;49;Divorced;18;Technology;Project Manager;2;7;1;7;7;1;7;3;15;3;4;4;0;1;Yes;Non-Travel;3
+203;1307;Hani Saputra Kusnadi;Female;Surabaya;34;Divorced;10;Business;Business Analyst;1;5;1;5;3;2;0;3;17;3;4;;4;4;Yes;Travel_Frequently;4
+204;1308;Hani Kusnadi;Female;Probolinggo;40;Married;19;Data;Product Manager;2;15;8;7;2;3;7;3;15;3;3;;2;3;Yes;Travel_Rarely;4
+205;1309;Hadi Wijaya;Male;Kediri;38;Married;29;Technology;Technopreneur;2;17;7;1;0;0;0;3;19;3;2;;2;2;Yes;Travel_Rarely;3
+206;1310;Cahyo Wati Wijaya;Male;Sidoarjo;29;Married;27;Business;Business Analyst;3;10;1;10;4;1;9;4;22;3;2;;3;4;No;Travel_Rarely;2
+207;1311;Lestari Kusnadi;Female;Madiun;22;Divorced;5;Technology;Technopreneur;1;4;1;4;2;2;2;3;16;4;4;2;2;1;Yes;Travel_Rarely;2
+208;1312;Nadia Saputra Firmansyah;Female;Probolinggo;36;Single;18;Business;Business Development;1;8;1;8;1;1;7;3;13;3;2;4;2;1;No;Travel_Frequently;3
+209;1314;Hani Utama Setiawan;Female;Pasuruan;40;Married;9;Business;Business Analyst;2;5;9;3;2;0;2;3;14;2;4;4;5;4;No;Non-Travel;1
+210;1315;Fitri Utama Firmansyah;Female;Probolinggo;46;Divorced;1;Data;Product Manager;3;17;7;4;2;0;3;3;16;3;4;1;3;3;No;Travel_Rarely;3
+211;1317;Indah Rahmawati Kusnadi;Female;Madiun;32;Married;4;Business;Digital Marketing;3;14;1;14;8;9;8;;11;1;4;4;2;3;No;Travel_Rarely;2
+212;1318;Putri Kusnadi;Female;Probolinggo;30;Single;1;Data;Project Manager;3;12;1;11;8;5;8;;22;2;3;3;2;3;No;Non-Travel;3
+213;1319;Budi Saputra Setiawan;Male;Kediri;27;Single;20;Business;Business Development;2;7;1;7;7;0;7;;14;3;4;3;2;4;No;Travel_Frequently;3
+214;1321;Lestari Maulana;Female;Madiun;51;Married;8;Business;Business Analyst;3;16;5;10;9;4;7;;16;2;2;2;5;4;No;Travel_Rarely;1
+215;1322;Eka Saputri Ramadhan;Female;Mojokerto;30;Single;3;Business;Business Development;1;8;5;5;2;0;4;3;11;3;4;1;5;3;Yes;Travel_Rarely;3
+216;1324;Fitri Santoso Hidayat;Female;Blitar;41;Single;6;Technology;Technopreneur;3;16;3;1;0;0;0;3;18;3;4;4;3;3;Yes;Travel_Rarely;3
+217;1329;Putri Permata Kusnadi;Female;Pasuruan;30;Single;26;Technology;Project Manager;2;9;5;6;3;0;1;3;15;2;3;1;5;3;No;Travel_Frequently;2
+218;1331;Budi Utama Firmansyah;Male;Gresik;29;Single;1;Technology;Technopreneur;1;7;0;6;2;1;5;3;14;3;3;3;1;4;No;Travel_Rarely;2
+219;1333;Prasetyo Ramadhan;Male;Gresik;45;Single;6;Business;Business Development;3;;6;19;7;12;8;3;12;2;4;4;2;4;No;Non-Travel;3
+220;1334;Adi Purnama;Male;Sidoarjo;54;Married;3;Technology;Business Analyst;2;;2;6;2;0;5;3;14;3;4;1;4;4;No;Travel_Rarely;3
+221;1336;Nugroho Wijaya;Male;Sidoarjo;36;Single;5;Data;Product Manager;2;;8;13;11;3;7;3;16;3;4;2;3;4;No;Travel_Rarely;4
+222;1338;Citra Wijaya;Female;Pasuruan;33;Married;4;Business;Digital Marketing;1;;6;3;2;1;1;4;21;2;3;2;3;4;No;Travel_Rarely;3
+223;1340;Indah Saputri Santoso;Female;Blitar;37;Divorced;11;Technology;Technopreneur;3;10;1;10;8;0;7;3;14;3;2;4;1;3;Yes;Travel_Frequently;3
+224;1344;Prasetyo Saputri Wijaya;Male;Probolinggo;38;Divorced;3;Technology;Product Manager;3;17;0;16;10;5;13;3;12;3;1;3;6;3;No;Travel_Rarely;2
+225;1346;Mahendra Hidayat;Male;Madiun;31;Married;1;Data;Business Analyst;2;6;0;;4;1;4;3;12;1;3;3;2;4;No;Non-Travel;3
+226;1349;Hani Maulana;Female;Probolinggo;59;Married;3;Business;Business Development;1;7;3;;0;0;0;3;17;2;3;4;6;1;No;Travel_Rarely;3
+227;1350;Maya Purnama;Female;Blitar;37;Divorced;4;Technology;Product Manager;1;13;4;;8;5;8;3;17;3;1;4;2;3;No;Travel_Frequently;3
+228;1352;Lestari Permata Santoso;Female;Lamongan;29;Married;1;Data;Business Analyst;3;11;1;;10;4;1;3;14;3;2;4;5;4;No;Travel_Frequently;3
+229;1355;Fitri Prakoso;Female;Malang;35;Single;1;Business;Business Development;3;10;1;10;7;;8;3;14;3;3;3;3;1;No;Travel_Frequently;4
+230;1356;Bella Wibowo;Female;Gresik;29;Single;18;Data;Product Manager;1;4;1;4;3;;1;3;13;2;3;4;3;3;Yes;Travel_Rarely;2
+231;1358;Fajar Pratama Purnama;Male;Gresik;52;Single;2;Data;Business Analyst;1;6;7;2;2;;2;3;15;2;3;4;3;2;No;Travel_Rarely;2
+232;1360;Dewi Prakoso;Female;Gresik;42;Married;4;Business;Digital Marketing;5;22;1;22;17;;15;3;11;3;3;4;3;4;No;Travel_Rarely;3
+233;1361;Bella Kusnadi;Female;Jember;59;Married;6;Technology;Product Manager;1;7;8;2;2;2;2;3;17;3;2;3;2;4;No;Travel_Rarely;2
+234;1362;Ayu Maulana;Female;Gresik;50;Divorced;1;Business;Digital Marketing;5;32;3;7;0;0;6;3;11;3;4;4;3;3;No;Travel_Rarely;2
+235;1363;Lukman Saputra Maulana;Male;Kediri;33;Married;14;Technology;Product Manager;1;8;5;5;4;0;4;3;13;3;3;4;2;3;Yes;Travel_Rarely;1
+236;1364;Fajar Saputra Wijaya;Male;Gresik;43;Married;16;Data;Business Analyst;4;22;5;17;13;1;9;4;22;3;4;4;3;3;Yes;Travel_Rarely;3
+237;1367;Hani Wati Kusnadi;Female;Pasuruan;33;Married;2;Technology;Technopreneur;1;13;7;9;7;1;;4;20;3;1;1;3;1;No;Travel_Rarely;4
+238;1368;Dwi Rahmawati Santoso;Male;Surabaya;52;Single;2;Business;Business Analyst;5;33;1;33;7;15;;3;18;2;1;3;2;4;Yes;Non-Travel;4
+239;1369;Kartika Maulana;Female;Madiun;32;Married;4;Technology;Technopreneur;1;6;2;4;3;1;;3;11;3;3;2;5;1;No;Travel_Rarely;3
+240;1371;Gilang Saputri Kusnadi;Male;Lamongan;32;Single;1;Technology;Project Manager;1;4;0;3;2;1;;3;14;2;4;3;2;4;Yes;Travel_Rarely;1
+241;1372;Lukman Utama Hidayat;Male;Malang;39;Divorced;1;Data;Product Manager;1;7;7;3;2;1;2;3;14;3;3;3;1;3;No;Travel_Rarely;3
+242;1373;Dewi Santoso;Female;Mojokerto;32;Married;26;Business;Digital Marketing;2;4;0;3;2;2;2;;18;3;3;4;2;1;No;Non-Travel;3
+243;1374;Gilang Wijaya;Male;Lamongan;41;Divorced;19;Technology;Technopreneur;2;17;2;1;0;0;0;;16;3;3;1;2;1;No;Travel_Rarely;2
+244;1375;Fajar Purnama;Male;Kediri;40;Divorced;24;Business;Digital Marketing;2;9;1;9;8;4;7;;17;3;1;4;3;1;No;Travel_Rarely;3
+245;1377;Hani Utama Surya;Female;Pasuruan;45;Married;1;Data;Product Manager;5;25;0;24;0;1;7;;11;4;3;4;2;3;No;Travel_Rarely;3
+246;1379;Fajar Kusuma Setiawan;Male;Malang;31;Divorced;3;Business;Business Development;3;9;9;2;2;2;2;3;12;3;2;3;3;1;No;Travel_Frequently;3
+247;1380;Dewi Setiawan;Female;Madiun;33;Married;5;Technology;Business Development;1;2;1;2;2;0;2;3;13;2;3;4;2;3;No;Travel_Rarely;2
+248;1382;Nadia Permata Kusnadi;Female;Gresik;34;Married;2;Data;Product Manager;2;13;6;11;9;5;9;3;13;2;4;1;3;2;No;Travel_Rarely;3
+249;1383;Maya Setiawan;Female;Gresik;37;Married;;Data;Project Manager;1;17;2;3;1;0;2;3;14;2;3;1;2;1;No;Travel_Rarely;2
+250;1387;Ayu Prakoso;Female;Madiun;45;Married;;Data;Business Analyst;2;9;4;3;2;0;2;3;17;4;1;3;1;4;No;Travel_Frequently;3
+251;1389;Putri Utama Purnama;Female;Pasuruan;37;Divorced;;Data;Business Analyst;3;17;6;1;0;0;0;3;11;3;1;3;5;2;No;Travel_Frequently;3
+252;1390;Lestari Utama Santoso;Female;Gresik;39;Single;;Data;Product Manager;3;20;0;19;6;11;8;4;25;3;3;3;1;4;No;Travel_Frequently;3
+253;1391;Bella Hidayat;Female;Madiun;29;Single;15;Business;Digital Marketing;1;6;1;6;5;1;5;3;19;3;3;4;1;1;No;Travel_Rarely;3
+254;1392;Adi Hidayat;Male;Pasuruan;42;Single;17;Data;Product Manager;2;10;3;3;2;0;2;3;13;4;4;1;1;3;Yes;Travel_Rarely;3
+255;1394;Budi Pratama Kusnadi;Male;Surabaya;29;Divorced;20;Data;Product Manager;2;10;2;3;2;0;2;3;14;3;4;4;2;4;No;Travel_Rarely;3
+256;1395;Hadi Maulana;;Mojokerto;25;Married;1;Business;Business Development;2;5;0;4;2;1;2;3;12;3;1;3;3;4;No;Travel_Rarely;3
+257;1396;Lestari Permata Maulana;;Jember;42;Divorced;2;Technology;Product Manager;1;10;0;9;6;7;8;3;11;2;4;1;4;3;Yes;Travel_Rarely;3
+258;1397;Prasetyo Santoso;;Madiun;40;Divorced;2;Technology;Product Manager;5;22;0;21;7;3;9;3;19;3;1;3;5;4;No;Travel_Rarely;3
+259;1399;Fajar Pratama Kusnadi;;Sidoarjo;51;Married;1;Business;Technopreneur;1;1;1;1;0;0;0;3;11;3;3;4;0;2;No;Travel_Rarely;2
+260;1401;Hadi Kusnadi;Male;Probolinggo;31;Single;29;Business;Business Development;1;6;0;5;4;1;4;3;11;2;3;2;2;2;No;Travel_Frequently;4
+261;1402;Gilang Utama Wijaya;Male;Lamongan;32;Married;7;;Business Analyst;1;5;1;5;1;0;3;4;20;4;2;2;3;3;No;Travel_Frequently;1
+262;1403;Dewi Permata Setiawan;Female;Probolinggo;38;Married;2;;Business Analyst;2;13;3;8;7;7;5;3;18;2;4;4;0;4;No;Non-Travel;3
+263;1405;Hadi Ramadhan;Male;Kediri;32;Single;2;;Technopreneur;2;9;4;6;2;0;4;3;13;2;4;1;5;4;No;Travel_Rarely;3
+264;1407;Ayu Saputri Hidayat;Female;Probolinggo;46;Married;2;;Business Analyst;4;28;3;7;7;7;7;3;12;1;3;2;2;2;Yes;Travel_Rarely;2
+265;1408;Putri Santoso;Female;Madiun;28;Single;2;Data;Product Manager;1;5;2;0;0;0;0;3;11;3;1;3;5;3;No;Travel_Rarely;1
+266;1409;Bella Permata Firmansyah;Female;Madiun;29;Married;2;Technology;Project Manager;2;10;2;0;0;0;0;3;19;2;1;2;2;2;No;Travel_Rarely;3
+267;1411;Hadi Prakoso;Male;Jember;31;Married;23;Data;Business Development;2;10;0;9;0;7;8;4;21;2;2;4;2;2;No;Travel_Rarely;3
+268;1412;Putri Wati Wibowo;Female;Gresik;25;Divorced;5;Business;Business Development;2;6;1;6;3;1;5;3;12;4;2;1;2;4;No;Non-Travel;3
+269;1415;Hadi Permata Hidayat;Male;Probolinggo;45;Married;20;Business;Digital Marketing;4;21;0;20;7;4;10;3;14;3;3;4;2;2;Yes;Travel_Rarely;3
+270;1417;Nugroho Prakoso;Male;Malang;36;Married;6;Business;Digital Marketing;1;16;0;15;13;10;11;3;11;3;4;4;4;3;No;Travel_Rarely;3
+271;1419;Kartika Hidayat;Female;;55;Single;1;Technology;Technopreneur;5;37;0;36;10;4;13;3;14;3;4;1;2;3;Yes;Travel_Rarely;3
+272;1420;Dewi Hidayat;Female;;47;Married;29;Technology;Technopreneur;3;10;1;10;7;9;9;3;12;3;1;2;2;4;Yes;Non-Travel;2
+273;1421;Mahendra Permata Firmansyah;Male;;28;Married;9;Business;Digital Marketing;1;5;1;5;2;0;4;4;23;3;4;4;3;4;No;Travel_Rarely;2
+274;1422;Maya Utama Surya;Female;;37;Married;6;Data;Product Manager;2;7;4;5;4;0;1;3;14;3;3;4;5;2;No;Travel_Rarely;4
+275;1423;Kurniawan Utama Kusnadi;Male;Probolinggo;21;Single;3;Data;Business Development;1;3;1;3;2;1;0;3;17;2;4;3;4;1;No;Travel_Rarely;4
+276;1424;Prasetyo Pratama Wijaya;Male;Madiun;37;Divorced;1;Data;Business Development;3;15;2;5;2;0;2;3;18;3;1;4;2;1;Yes;Non-Travel;3
+277;1425;Kurniawan Permata Hidayat;Male;Gresik;35;Divorced;22;Data;Business Analyst;3;10;7;7;7;6;2;3;18;;2;2;6;2;No;Travel_Rarely;2
+278;1427;Maya Utama Ramadhan;Female;Gresik;38;Divorced;7;Business;Business Analyst;2;8;1;8;0;7;7;4;24;;1;1;3;3;Yes;Travel_Rarely;3
+279;1428;Gita Kusuma Kusnadi;Female;Probolinggo;26;Divorced;1;Technology;Project Manager;2;6;1;6;5;1;4;4;20;;3;2;6;1;No;Travel_Frequently;1
+280;1430;Lestari Santoso;Female;Gresik;50;Divorced;4;Business;Digital Marketing;5;28;3;10;4;1;6;3;14;;1;2;4;1;No;Travel_Rarely;2
+281;1431;Nugroho Saputra Maulana;Male;Jember;53;Married;3;Technology;Product Manager;4;21;3;5;3;1;3;3;16;3;3;3;5;4;Yes;Travel_Rarely;2
+282;1433;Bella Anggraini Hidayat;Female;Sidoarjo;42;Married;1;Business;Product Manager;2;20;;20;16;11;6;4;25;3;2;3;3;3;No;Travel_Rarely;3
+283;1434;Lukman Santoso Santoso;Male;Sidoarjo;29;Single;2;Business;Digital Marketing;2;10;;10;7;0;9;3;18;3;2;4;3;1;No;Travel_Frequently;2
+284;1435;Dewi Wati Kusnadi;Female;Lamongan;55;Married;20;Business;Business Development;2;12;;10;7;0;8;3;19;3;2;4;4;4;Yes;Travel_Rarely;3
+285;1436;Ilham Saputra Firmansyah;Male;Malang;26;Married;11;Technology;Product Manager;2;5;;5;3;3;3;3;13;3;1;1;3;3;Yes;Travel_Frequently;3
+286;1438;Prasetyo Surya;Male;Surabaya;37;Single;1;Business;Business Development;1;17;1;17;12;5;7;3;12;3;4;4;3;2;No;Travel_Rarely;3
+287;1439;Dewi Saputra Surya;Female;Blitar;44;Divorced;24;Technology;Product Manager;1;19;3;1;0;0;0;4;22;3;4;3;0;4;Yes;Travel_Frequently;1
+288;1440;Budi Kusuma Hidayat;Male;Jember;38;Divorced;23;Technology;Product Manager;2;10;9;2;2;1;2;3;14;3;4;4;2;2;No;Travel_Rarely;3
+289;1441;Adi Utama Santoso;Male;Gresik;26;Divorced;16;Technology;Technopreneur;1;5;2;3;2;0;2;3;13;3;1;2;2;4;Yes;Travel_Rarely;3
+290;1443;Kurniawan Surya;Male;Sidoarjo;28;Single;8;Business;Product Manager;1;5;1;5;3;0;2;4;21;3;4;4;3;4;No;Travel_Rarely;3
+291;1445;Prasetyo Anggraini Purnama;Male;Mojokerto;49;Single;10;Data;Technopreneur;5;22;9;3;2;1;2;3;11;3;3;1;4;4;Yes;Travel_Frequently;3
+292;1446;Eka Wijaya Setiawan;Female;Madiun;36;Single;3;Technology;Business Development;2;10;4;8;0;7;7;3;12;3;3;2;2;4;No;Travel_Rarely;3
+293;1447;Nadia Wati Kusnadi;Female;Surabaya;31;Divorced;5;Data;Business Analyst;1;2;1;2;2;2;2;3;11;3;4;2;5;3;No;Travel_Frequently;2
+294;1448;Fajar Wijaya Wijaya;Male;Sidoarjo;26;Single;4;Technology;Project Manager;2;8;1;8;7;7;4;3;12;2;4;4;0;2;Yes;Travel_Rarely;3
+295;1449;Nadia Pratama Prakoso;Female;Jember;37;Married;9;Data;Business Analyst;1;4;1;4;2;1;2;3;12;3;2;4;3;3;Yes;Travel_Frequently;2
+296;1453;Ilham Santoso;Male;Mojokerto;42;Married;26;Technology;Technopreneur;4;23;5;20;4;4;8;3;14;3;3;2;2;4;No;Travel_Frequently;4
+297;1457;Kartika Wibowo;Female;Malang;18;Single;3;Data;Product Manager;1;0;1;0;0;0;0;3;13;3;3;3;2;3;No;Travel_Rarely;3
+298;1458;Maya Wijaya Wibowo;Female;Gresik;35;Married;16;Technology;Business Development;3;12;0;11;9;6;9;3;15;3;3;2;3;3;No;Travel_Rarely;2
+299;1459;Mahendra Firmansyah;Male;Probolinggo;36;Married;18;Technology;Technopreneur;1;4;4;1;0;0;0;3;18;4;3;4;2;4;No;Travel_Frequently;3
+300;1460;Kurniawan Santoso Wibowo;Male;Surabaya;51;Divorced;2;Business;Business Analyst;2;13;5;4;1;1;2;3;18;1;4;2;3;4;No;Travel_Rarely;3
+301;1461;Lestari Firmansyah;Female;Surabaya;41;Single;2;Business;Business Development;4;22;1;22;10;0;4;3;19;3;4;2;2;2;No;Travel_Rarely;3
+302;1464;Bella Wijaya;Female;Surabaya;18;Single;10;Business;Business Development;1;0;1;0;0;0;0;3;12;2;4;3;2;1;No;Travel_Rarely;3
+303;1465;Jihan Anggraini Santoso;Female;Malang;28;Single;16;Data;Business Analyst;2;9;0;8;3;0;7;3;19;4;2;1;2;3;No;Travel_Rarely;3
+304;1466;Budi Wati Hidayat;Male;Lamongan;31;Married;7;Technology;Project Manager;2;10;4;8;7;7;7;3;11;4;2;4;3;2;No;Travel_Rarely;2
+305;1467;Bella Anggraini Surya;Female;Blitar;39;Divorced;1;Technology;Project Manager;3;19;0;18;10;3;7;3;17;4;3;4;5;1;No;Travel_Rarely;2
+306;1468;Ilham Rahmawati Wijaya;Male;Kediri;36;Married;24;Technology;Project Manager;2;11;7;9;8;0;8;3;15;3;2;2;3;3;No;Non-Travel;3
+307;1469;Lestari Saputri Wibowo;Female;Pasuruan;32;Married;7;Data;Business Analyst;2;13;1;13;8;4;8;3;14;2;4;3;3;3;No;Travel_Rarely;2
+308;1471;Gita Pratama Purnama;Female;Blitar;38;Married;25;Business;Digital Marketing;3;19;3;10;8;0;1;3;17;2;1;2;2;3;No;Travel_Rarely;3
+309;1472;Adi Ramadhan;Male;Kediri;58;Divorced;1;Data;Business Analyst;2;12;2;5;3;1;2;3;13;1;4;3;2;4;Yes;Non-Travel;3
+310;1473;Ilham Saputra Wijaya;Male;Lamongan;31;Married;5;Business;Business Analyst;1;6;0;5;2;0;3;3;12;3;3;4;4;3;Yes;Travel_Rarely;3
+311;1474;Prasetyo Santoso Setiawan;Male;Surabaya;31;Married;2;Business;Business Analyst;2;9;3;2;2;1;0;3;12;2;1;1;1;4;No;Travel_Rarely;3
+312;1475;Fitri Anggraini Firmansyah;Female;Madiun;45;Divorced;7;Data;Product Manager;3;24;1;24;9;9;11;3;18;3;1;1;2;1;No;Travel_Frequently;3
+313;1477;Jihan Ramadhan;Female;Kediri;31;Divorced;2;Technology;Project Manager;1;3;0;2;2;2;2;3;18;3;3;4;2;2;Yes;Travel_Rarely;1
+314;1478;Kartika Prakoso;Female;Blitar;33;Married;5;Technology;Technopreneur;3;12;6;10;6;8;8;3;11;3;4;2;2;2;No;Travel_Frequently;3
+315;1479;Ayu Santoso Setiawan;Female;Kediri;39;Married;10;Data;Business Analyst;4;21;1;21;9;11;10;3;14;3;3;1;3;4;Yes;Travel_Rarely;3
+316;1480;Gilang Saputra Firmansyah;Male;Lamongan;43;Single;10;Technology;Product Manager;1;9;0;8;7;1;7;3;19;3;3;4;5;1;No;Travel_Frequently;3
+317;1481;Indah Hidayat;Female;Gresik;49;Single;1;Business;Digital Marketing;4;25;7;7;1;0;7;3;12;2;3;3;2;4;Yes;Travel_Rarely;3
+318;1482;Eka Wati Hidayat;Female;Gresik;52;Married;8;Business;Digital Marketing;2;11;2;8;2;7;7;3;15;2;3;2;3;1;No;Travel_Rarely;2
+319;1483;Gilang Saputra Wibowo;Male;Jember;27;Single;5;Technology;Project Manager;1;4;1;4;3;1;2;3;12;3;3;2;2;2;Yes;Travel_Rarely;2
+320;1484;Gilang Pratama Santoso;Male;Kediri;32;Married;8;Data;Business Analyst;2;13;1;13;12;11;9;3;11;2;3;2;2;4;Yes;Travel_Rarely;3
+321;1485;Lukman Santoso;Male;Madiun;27;Single;2;Technology;Project Manager;2;5;1;5;4;0;4;3;11;3;4;3;3;1;Yes;Travel_Rarely;3
+322;1486;Cahyo Pratama Hidayat;Male;Gresik;31;Divorced;7;Business;Business Development;2;13;4;7;7;1;7;3;12;3;4;4;3;4;No;Travel_Rarely;3
+323;1487;Eka Saputra Firmansyah;Female;Kediri;32;Single;2;Data;Business Analyst;2;10;7;7;7;0;7;3;16;4;1;4;0;3;No;Travel_Rarely;2
+324;1489;Dwi Permata Hidayat;Male;Malang;28;Married;2;Business;Business Development;1;5;5;3;2;2;2;3;13;1;1;4;4;4;Yes;Travel_Rarely;2
+325;1492;Fitri Kusuma Prakoso;Female;Surabaya;30;Married;28;Data;Product Manager;2;11;1;10;8;1;9;3;13;3;4;4;2;4;No;Travel_Rarely;3
+326;1494;Dwi Setiawan;Male;Sidoarjo;31;Married;7;Business;Business Development;3;10;1;10;9;8;9;4;24;2;3;3;2;1;No;Travel_Frequently;3
+327;1495;Lukman Setiawan;Male;Sidoarjo;39;Married;7;Technology;Product Manager;5;21;1;21;9;13;3;3;15;2;3;4;2;1;No;Travel_Frequently;3
+328;1496;Hani Kusuma Santoso;Female;Kediri;39;Married;3;Technology;Project Manager;2;12;4;1;0;0;0;3;18;3;4;3;3;1;Yes;Travel_Rarely;2
+329;1497;Putri Anggraini Surya;Female;Lamongan;33;Single;10;Technology;Product Manager;2;9;3;7;7;0;1;3;14;2;2;4;6;3;No;Travel_Frequently;2
+330;1499;Indah Santoso Setiawan;Female;Gresik;47;Married;5;Business;Product Manager;5;21;4;3;2;1;1;3;11;3;4;3;2;2;No;Travel_Rarely;3
+331;1501;Kartika Ningsih Ramadhan;Female;Blitar;43;Divorced;10;Business;Digital Marketing;2;9;1;9;7;0;0;3;11;2;3;3;3;2;No;Travel_Frequently;4
+332;1502;Indah Rahmawati Ramadhan;Female;Malang;27;Married;1;Technology;Project Manager;2;6;0;5;4;1;4;3;13;3;3;2;0;4;Yes;Non-Travel;3
+333;1503;Nadia Ningsih Surya;Female;Probolinggo;54;Single;20;Business;Product Manager;2;20;3;4;3;0;3;3;12;3;4;3;4;4;No;Travel_Frequently;2
+334;1504;Lestari Hidayat;Female;Malang;43;Married;7;Technology;Technopreneur;3;10;8;1;0;0;0;3;16;3;3;1;1;1;No;Travel_Rarely;2
+335;1506;Lukman Pratama Maulana;Male;Malang;45;Married;8;Data;Product Manager;2;12;9;10;9;9;8;3;14;3;4;4;3;1;No;Travel_Rarely;3
+336;1507;Hadi Firmansyah;Male;Sidoarjo;40;Married;1;Data;Business Analyst;2;6;2;4;3;0;2;4;22;1;2;4;2;3;Yes;Travel_Rarely;2
+337;1509;Citra Hidayat;Female;Malang;29;Married;8;Business;Business Analyst;1;7;1;7;7;0;7;3;11;1;2;1;4;4;Yes;Travel_Rarely;2
+338;1513;Hadi Anggraini Setiawan;Male;Malang;29;Single;9;Technology;Project Manager;1;4;0;3;2;2;2;3;17;2;2;4;2;3;No;Travel_Rarely;3
+339;1514;Dwi Prakoso;Male;Kediri;30;Divorced;5;Data;Business Analyst;2;10;1;10;9;1;2;3;13;2;4;3;2;3;No;Travel_Rarely;3
+340;1515;Prasetyo Wijaya;Male;Jember;27;Married;8;Technology;Product Manager;2;8;1;8;7;0;7;3;18;3;2;2;3;1;No;Travel_Rarely;3
+341;1516;Kartika Utama Santoso;Female;Blitar;37;Divorced;5;Data;Business Development;2;8;7;6;2;0;4;3;16;3;4;4;2;3;No;Travel_Rarely;2
+342;1520;Kurniawan Setiawan;Male;Pasuruan;38;Divorced;15;Technology;Technopreneur;3;12;0;11;10;2;9;3;14;2;3;4;3;2;Yes;Travel_Rarely;3
+343;1522;Hani Saputra Wibowo;Female;Blitar;31;Single;7;Technology;Project Manager;3;11;1;11;9;4;10;3;14;3;3;4;2;3;Yes;Travel_Rarely;2
+344;1523;Fitri Anggraini Setiawan;Female;Malang;29;Divorced;10;Technology;Technopreneur;2;7;1;7;7;1;7;3;14;2;4;2;2;1;Yes;Travel_Rarely;3
+345;1525;Eko Wijaya;Male;Probolinggo;35;Single;5;Data;Business Analyst;3;17;0;16;6;0;13;3;13;3;3;2;5;4;No;Travel_Rarely;3
+346;1527;Ilham Saputra Purnama;Male;Malang;23;Divorced;26;Data;Product Manager;1;4;1;4;2;0;2;3;12;3;3;4;2;3;No;Travel_Rarely;2
+347;1529;Cahyo Rahmawati Kusnadi;Male;Malang;41;Single;6;Business;Business Development;2;8;6;5;4;1;2;3;15;2;4;2;3;4;Yes;Travel_Rarely;3
+348;1533;Indah Wijaya Purnama;Female;Kediri;47;Single;4;Business;Business Analyst;2;5;3;0;0;0;0;3;19;3;2;3;3;1;No;Travel_Frequently;3
+349;1534;Fajar Surya;Male;Blitar;42;Single;23;Data;Product Manager;4;16;2;1;0;0;0;3;14;3;1;4;2;2;No;Travel_Rarely;3
+350;1535;Dwi Maulana;Male;Madiun;29;Married;2;Technology;Project Manager;2;4;1;4;3;0;2;3;14;3;4;3;3;1;No;Non-Travel;2
+351;1537;Hadi Kusuma Purnama;Male;Surabaya;42;Divorced;2;Business;Digital Marketing;1;4;0;3;2;1;0;3;11;3;3;3;5;3;Yes;Travel_Rarely;3
+352;1539;Citra Ningsih Ramadhan;Female;Mojokerto;32;Married;2;Data;Product Manager;1;8;1;8;0;0;7;3;13;3;3;2;4;3;No;Travel_Rarely;3
+353;1541;Jihan Santoso Purnama;Female;Pasuruan;48;Married;29;Technology;Project Manager;3;15;3;0;0;0;0;4;21;3;1;3;3;2;No;Travel_Rarely;1
+354;1542;Ilham Maulana;Male;Blitar;37;Divorced;6;Data;Product Manager;2;13;4;7;7;6;7;3;13;4;3;1;2;1;Yes;Travel_Rarely;3
+355;1543;Fitri Wijaya;Female;Madiun;30;Married;25;Business;Digital Marketing;2;4;7;2;2;2;2;3;12;3;4;3;2;2;Yes;Non-Travel;4
+356;1544;Ayu Saputri Kusnadi;Female;Gresik;26;Married;1;Business;Business Development;2;8;1;8;7;7;7;3;17;3;3;3;3;2;No;Travel_Rarely;3
+357;1545;Nugroho Santoso;Male;Probolinggo;42;Single;2;Business;Business Development;2;14;3;1;0;0;0;4;23;2;1;4;6;2;No;Travel_Rarely;3
+358;1546;Lukman Hidayat;Male;Blitar;21;Single;1;Technology;Product Manager;1;3;1;3;2;1;2;3;11;2;1;2;3;3;Yes;Travel_Frequently;3
+359;1547;Ayu Wati Purnama;Female;Pasuruan;36;Single;1;Data;Product Manager;2;7;4;1;0;0;0;3;15;3;4;4;6;2;No;Non-Travel;3
+360;1548;Lestari Ningsih Hidayat;Female;Madiun;36;Married;3;Business;Digital Marketing;3;16;4;13;9;1;12;3;11;2;1;4;2;1;No;Travel_Frequently;3
+361;1549;Ayu Ningsih Wijaya;Female;Probolinggo;57;Married;1;Technology;Product Manager;2;15;2;3;2;1;2;3;11;3;4;3;2;3;No;Travel_Rarely;3
+362;1550;Hadi Saputri Purnama;Male;Mojokerto;40;Married;10;Business;Digital Marketing;1;10;3;7;7;1;7;3;13;4;4;3;3;3;Yes;Travel_Rarely;3
+363;1551;Eka Kusuma Hidayat;Female;Mojokerto;21;Single;9;Business;Business Analyst;1;3;1;3;2;2;2;4;24;3;1;4;3;3;No;Non-Travel;2
+364;1552;Bella Pratama Ramadhan;Female;Madiun;33;Single;5;Technology;Project Manager;1;1;1;1;0;0;0;3;13;3;4;3;2;2;Yes;Travel_Rarely;3
+365;1553;Eko Wijaya Firmansyah;Male;Jember;37;Married;10;Data;Product Manager;1;17;6;5;4;0;3;4;20;3;3;1;3;2;No;Travel_Rarely;3
+366;1554;Citra Rahmawati Firmansyah;Female;Kediri;46;Married;7;Business;Digital Marketing;2;7;2;1;0;0;0;3;14;3;3;3;2;3;No;Non-Travel;4
+367;1555;Prasetyo Kusuma Hidayat;Male;Blitar;41;Single;4;Business;Business Development;2;8;1;8;7;7;7;3;18;3;1;2;5;3;No;Travel_Frequently;3
+368;1556;Ilham Prakoso;Male;Kediri;50;Single;10;Business;Business Analyst;3;20;6;4;3;1;3;3;15;2;4;4;2;4;No;Travel_Rarely;3
+369;1557;Gilang Surya;Male;Blitar;40;Married;22;Technology;Product Manager;2;8;2;6;4;1;0;3;12;2;3;3;6;1;Yes;Travel_Rarely;3
+370;1558;Hadi Ningsih Firmansyah;Male;Malang;31;Single;9;Business;;1;3;0;2;2;2;2;3;16;2;3;2;5;4;Yes;Travel_Rarely;3
+371;1560;Nugroho Utama Kusnadi;Male;Surabaya;21;Single;12;Technology;;1;1;1;1;0;0;0;3;15;4;3;2;0;4;No;Travel_Rarely;3
+372;1562;Ilham Santoso Maulana;Male;Pasuruan;29;Single;23;Technology;;1;6;9;3;2;1;2;3;16;3;4;4;4;4;No;Travel_Rarely;3
+373;1563;Fitri Saputri Firmansyah;Female;Gresik;35;Single;9;Business;;2;10;9;1;1;0;0;3;19;2;3;2;5;3;No;Travel_Rarely;3
+374;1564;Kartika Kusuma Ramadhan;Female;Jember;27;Divorced;1;Technology;Product Manager;1;5;1;5;2;0;4;3;11;3;4;2;2;2;No;Travel_Rarely;3
+375;1568;Ayu Saputri Wibowo;Female;Jember;28;Single;9;Business;Business Analyst;2;7;1;7;5;0;7;3;16;3;2;4;1;4;No;Travel_Rarely;3
+376;1569;Kartika Firmansyah;Female;Sidoarjo;49;Single;7;Business;Business Development;3;26;8;5;2;0;0;4;24;2;2;3;2;3;No;Travel_Rarely;3
+377;1572;Ayu Santoso Purnama;Female;Blitar;51;Married;14;Technology;Digital Marketing;2;18;4;7;7;0;7;3;11;3;3;4;2;3;No;Travel_Rarely;2
+378;1573;Putri Rahmawati Kusnadi;Female;Kediri;36;Married;2;Technology;Project Manager;1;6;4;2;2;2;2;3;13;3;4;3;3;2;No;Travel_Rarely;3
+379;1574;Eko Firmansyah;Male;Surabaya;34;Single;19;Technology;Project Manager;2;9;8;5;2;0;4;3;13;4;1;4;3;2;Yes;Non-Travel;2
+380;1576;Lestari Saputri Prakoso;Female;Sidoarjo;55;Single;2;Technology;Product Manager;4;30;2;5;4;1;2;3;13;3;3;4;2;3;Yes;Travel_Rarely;3
+381;1577;Kartika Wijaya Firmansyah;Female;Kediri;24;Divorced;10;Business;Business Development;;5;1;5;2;0;3;3;12;3;4;3;2;4;Yes;Travel_Rarely;4
+382;1578;Indah Setiawan;Female;Mojokerto;30;Married;2;Data;Product Manager;;1;1;1;0;0;0;3;18;3;3;2;3;1;No;Travel_Rarely;3
+383;1580;Gita Ningsih Santoso;Female;Mojokerto;26;Single;3;Business;Business Analyst;;7;0;6;4;0;4;4;22;3;3;1;2;3;No;Travel_Frequently;3
+384;1581;Gita Saputri Wijaya;Female;Surabaya;22;Married;11;Data;Product Manager;;2;1;2;1;1;2;3;13;3;1;2;1;4;No;Travel_Rarely;3
+385;1582;Ayu Kusuma Wibowo;Female;Sidoarjo;36;Married;2;Technology;Product Manager;3;10;1;10;9;9;0;3;13;2;2;3;2;2;No;Travel_Rarely;3
+386;1583;Gilang Kusnadi;Male;Blitar;30;Single;4;Technology;Technopreneur;1;3;9;1;0;0;0;4;23;3;3;4;4;3;Yes;Travel_Frequently;3
+387;1585;Gita Surya;Female;Kediri;37;Divorced;14;Data;Product Manager;1;18;1;18;7;12;17;3;12;3;4;1;2;;No;Travel_Rarely;2
+388;1586;Fitri Santoso Santoso;Female;Madiun;40;Divorced;2;Technology;Technopreneur;2;8;7;5;4;1;3;3;12;3;4;2;5;;No;Travel_Rarely;3
+389;1587;Maya Hidayat;Female;Jember;42;Divorced;1;Data;Business Analyst;1;8;3;5;2;1;2;3;16;3;2;1;5;2;No;Travel_Rarely;3
+390;1588;Jihan Wati Wijaya;Female;Madiun;37;Single;10;Data;Technopreneur;2;18;2;1;0;0;1;3;12;3;3;2;2;4;Yes;Travel_Rarely;2
+391;1590;Lukman Surya;Male;Lamongan;43;Divorced;12;Data;Business Analyst;4;25;1;25;10;3;9;3;11;2;1;2;3;3;No;Travel_Rarely;3
+392;1591;Putri Santoso Surya;Female;Jember;40;Married;2;Business;Business Analyst;2;20;6;1;0;0;0;4;22;2;2;3;3;2;No;Travel_Rarely;3
+393;1592;Maya Permata Purnama;Female;Gresik;54;Married;5;Business;Business Development;5;24;4;4;2;1;2;3;11;3;1;1;4;3;No;Travel_Rarely;2
+394;1594;Nadia Setiawan;Female;Kediri;34;Married;4;Business;Business Development;2;6;9;3;2;1;2;3;15;3;3;3;3;1;No;Non-Travel;3
+395;1595;Prasetyo Utama Wijaya;Male;Mojokerto;31;Married;7;Technology;Product Manager;2;13;1;13;10;3;12;3;12;3;2;1;;2;No;Travel_Rarely;1
+396;1596;Adi Kusnadi;Male;Jember;43;Married;21;Business;Business Analyst;1;8;7;3;2;1;2;4;20;3;4;4;;1;No;Travel_Frequently;3
+397;1597;Hani Wijaya;Female;Jember;43;Divorced;8;Technology;Project Manager;2;8;4;5;2;0;2;3;14;3;3;3;;4;Yes;Travel_Rarely;3
+398;1598;Gita Saputra Firmansyah;Female;Madiun;25;Single;4;Data;Business Analyst;2;5;1;5;4;1;3;3;11;2;2;4;;2;Yes;Travel_Rarely;3
+399;1599;Mahendra Saputra Prakoso;Male;Jember;37;Married;25;Business;Digital Marketing;2;15;3;13;11;10;7;3;15;3;2;3;2;1;Yes;Non-Travel;3
+400;1601;Hani Pratama Maulana;Female;Gresik;31;Married;1;Technology;Digital Marketing;1;4;1;4;2;3;2;3;12;2;4;1;3;3;No;Travel_Rarely;3
+401;1602;Gilang Wibowo;Male;Probolinggo;39;Divorced;1;Data;Product Manager;5;21;1;21;8;1;6;3;14;3;2;3;3;3;Yes;Travel_Frequently;3
+402;1604;Lestari Prakoso;Female;Probolinggo;56;Married;6;Business;Business Development;4;36;9;7;7;7;7;3;11;4;3;1;0;4;No;Travel_Frequently;2
+403;1605;Kurniawan Anggraini Maulana;Male;Kediri;30;Single;12;Data;Business Analyst;2;6;0;5;4;4;4;3;11;3;2;3;6;2;No;Travel_Rarely;3
+404;1606;Mahendra Santoso;Male;Probolinggo;41;Married;1;Business;Digital Marketing;3;10;1;10;7;0;7;3;16;4;2;1;2;3;No;Travel_Rarely;3
+405;1607;Gilang Rahmawati Hidayat;Male;Mojokerto;28;Divorced;17;Data;Product Manager;2;10;1;10;0;1;8;3;12;3;3;1;2;4;No;Travel_Rarely;3
+406;1608;Ayu Setiawan;Female;Surabaya;25;Married;3;Business;Digital Marketing;1;6;5;2;2;0;2;3;13;3;1;1;5;3;No;Travel_Rarely;3
+407;1609;Cahyo Wijaya;Male;Kediri;52;Married;3;Business;Digital Marketing;3;28;2;5;4;0;4;3;14;2;4;3;4;3;Yes;Travel_Rarely;3
+408;1611;Hani Wati Firmansyah;Female;Jember;45;Married;10;Data;Product Manager;1;8;3;2;2;0;2;4;21;3;1;4;3;4;No;Travel_Rarely;2
+409;1612;Jihan Permata Wijaya;Female;Probolinggo;52;Married;4;Data;Project Manager;4;31;2;5;2;1;4;3;13;3;4;4;2;4;No;Travel_Rarely;1
+410;1613;Fitri Saputri Wibowo;Female;Probolinggo;42;Divorced;29;Technology;Technopreneur;2;19;2;5;4;0;2;3;11;3;1;3;3;2;No;Travel_Frequently;3
+411;1614;Hadi Kusuma Firmansyah;Male;Pasuruan;30;Single;2;Technology;Project Manager;2;11;2;5;4;0;2;4;20;1;3;4;2;3;No;Travel_Rarely;3
+412;1615;Lukman Saputra Wibowo;Male;Madiun;60;Married;7;Technology;Technopreneur;5;33;5;29;8;11;10;3;11;3;1;1;5;4;No;Travel_Rarely;1
+413;1617;Dewi Purnama;Female;Gresik;46;Divorced;18;Business;Project Manager;2;19;2;10;7;0;8;3;14;3;3;3;5;3;No;Travel_Rarely;2
+414;1618;Dewi Ramadhan;Female;Surabaya;42;Married;28;Data;Product Manager;2;7;0;6;5;0;4;3;11;2;4;4;4;4;No;Travel_Frequently;4
+415;1619;Hani Kusuma Hidayat;Female;Jember;24;Single;1;Technology;Technopreneur;1;6;1;5;3;1;4;3;16;3;1;2;4;2;Yes;Travel_Rarely;3
+416;1621;Lestari Ningsih Maulana;Female;Pasuruan;34;Divorced;6;Technology;Product Manager;1;3;0;2;2;1;0;3;16;1;4;3;3;4;No;Travel_Frequently;2
+417;1622;Ilham Permata Ramadhan;Male;Sidoarjo;38;Married;2;Business;Digital Marketing;1;1;1;1;0;0;0;4;23;3;4;4;3;3;Yes;Travel_Frequently;3
+418;1623;Hani Hidayat;Female;Malang;40;Married;2;Data;Product Manager;5;21;0;20;15;1;12;3;14;3;3;3;2;4;No;Travel_Rarely;3
+419;1624;Gilang Wijaya Santoso;Male;Kediri;26;Divorced;23;Data;Product Manager;1;3;1;3;2;0;2;4;22;3;1;4;3;2;No;Travel_Rarely;1
+420;1625;Putri Hidayat;Female;Lamongan;30;Married;3;Data;Business Analyst;1;9;4;5;3;1;4;3;15;3;3;4;3;3;No;Non-Travel;1
+421;1627;Putri Anggraini Purnama;Female;Surabaya;29;Married;3;Technology;Project Manager;3;10;1;10;2;0;7;3;18;2;2;3;2;3;No;Travel_Rarely;3
+422;1628;Kartika Anggraini Wijaya;Female;Gresik;29;Married;25;Technology;Project Manager;1;6;5;2;2;1;1;3;16;2;3;2;2;2;No;Travel_Rarely;4
+423;1630;Dewi Saputri Maulana;Female;Probolinggo;19;Single;2;Business;Business Analyst;1;1;1;1;0;0;0;3;12;2;1;4;3;3;No;Travel_Rarely;4
+424;1631;Kartika Saputra Maulana;Female;Malang;30;Married;22;Data;Business Analyst;3;10;0;9;8;7;8;3;11;3;3;1;3;3;No;Non-Travel;3
+425;1633;Lestari Rahmawati Wijaya;Female;Mojokerto;57;Divorced;29;Technology;Technopreneur;4;32;3;1;0;0;0;3;12;2;1;4;3;3;No;Travel_Rarely;2
+426;1635;Bella Pratama Wijaya;Female;Mojokerto;50;Married;29;Technology;Product Manager;4;28;0;27;10;15;7;3;15;2;2;3;2;2;No;Travel_Rarely;3
+427;1638;Eko Purnama;Male;Surabaya;30;Single;2;Data;Product Manager;1;12;0;11;7;6;7;3;14;3;3;4;2;3;No;Non-Travel;2
+428;1639;Jihan Rahmawati Setiawan;Female;Blitar;60;Married;28;Data;Business Analyst;3;22;4;18;13;13;11;3;19;2;3;1;5;4;No;Travel_Frequently;4
+429;1640;Lukman Maulana;Male;Blitar;47;Divorced;2;Technology;Technopreneur;2;20;5;5;0;0;4;3;13;3;1;4;2;3;No;Travel_Rarely;3
+430;1641;Nadia Anggraini Hidayat;Female;Mojokerto;46;Married;2;Data;Business Analyst;4;26;6;3;2;0;1;3;13;3;1;3;2;3;No;Travel_Rarely;1
+431;1642;Nadia Saputri Firmansyah;Female;Mojokerto;35;Single;22;Business;Business Analyst;1;6;0;5;4;4;3;3;15;1;4;3;2;3;No;Travel_Rarely;3
+432;1644;Nugroho Setiawan;Male;Mojokerto;54;Single;8;Business;Digital Marketing;2;19;7;1;0;0;0;3;11;3;3;3;3;3;No;Travel_Rarely;3
+433;1645;Hani Ningsih Wibowo;Female;Jember;34;Divorced;2;Technology;Technopreneur;1;14;3;7;3;5;7;3;12;2;4;3;3;3;No;Travel_Rarely;3
+434;1646;Nugroho Wijaya Hidayat;Male;Jember;46;Married;10;Business;Digital Marketing;3;15;2;3;2;1;2;3;19;2;3;4;3;3;Yes;Travel_Rarely;3
+435;1647;Eka Maulana;Female;Madiun;31;Divorced;9;Technology;Project Manager;3;13;1;13;8;0;8;4;25;3;3;2;6;4;No;Travel_Rarely;4
+436;1648;Hadi Rahmawati Purnama;Male;Malang;33;Married;15;Data;Product Manager;3;15;7;7;6;7;7;3;12;3;2;3;2;4;Yes;Travel_Rarely;4
+437;1649;Cahyo Utama Santoso;Male;Gresik;33;Divorced;10;Data;Business Development;1;8;7;4;3;1;3;3;13;1;1;4;2;1;No;Travel_Rarely;3
+438;1650;Joko Purnama;Male;Kediri;30;Single;7;Technology;Product Manager;1;4;0;3;2;1;2;3;14;3;4;2;3;1;No;Travel_Rarely;3
+439;1651;Hadi Ningsih Purnama;Male;Lamongan;35;Married;16;Technology;Product Manager;3;10;4;8;7;0;0;3;12;3;4;3;2;3;Yes;Travel_Rarely;3
+440;1653;Dwi Ningsih Wijaya;Male;Sidoarjo;31;Married;20;Business;Business Development;3;12;3;1;0;0;0;3;12;3;1;3;2;1;No;Travel_Frequently;3
+441;1654;Adi Setiawan;Male;Pasuruan;34;Divorced;23;Business;Digital Marketing;3;11;9;3;2;0;2;3;15;3;2;1;2;3;Yes;Travel_Frequently;3
+442;1655;Fitri Maulana;Female;Surabaya;42;Married;5;Business;Business Analyst;1;8;4;2;2;2;0;3;17;3;2;3;4;4;No;Travel_Frequently;3
+443;1656;Eka Pratama Purnama;Female;Blitar;36;Single;10;Technology;Digital Marketing;3;10;1;10;3;9;7;3;14;3;2;4;3;4;No;Non-Travel;2
+444;1657;Gilang Pratama Kusnadi;Male;Mojokerto;22;Single;4;Technology;Business Development;1;4;5;2;2;1;2;3;16;2;3;3;3;3;No;Travel_Frequently;3
+445;1658;Cahyo Firmansyah;Male;Sidoarjo;48;Married;2;Technology;Technopreneur;2;14;2;9;7;6;7;3;14;3;2;4;2;1;No;Travel_Rarely;3
+446;1659;Cahyo Anggraini Ramadhan;Male;Malang;55;Single;18;Technology;Technopreneur;4;37;3;10;9;7;7;4;23;3;1;2;2;4;No;Travel_Rarely;3
+447;1661;Prasetyo Maulana;Male;Kediri;41;Single;10;Technology;Product Manager;2;16;7;14;3;1;10;3;14;3;4;4;3;4;No;Non-Travel;3
+448;1662;Citra Rahmawati Santoso;Female;Sidoarjo;35;Married;1;Data;Project Manager;2;15;9;11;9;6;9;3;11;3;2;3;2;3;No;Travel_Rarely;3
+449;1664;Indah Surya;Female;Lamongan;40;Single;6;Business;Business Development;4;22;7;20;6;5;13;3;15;3;2;3;3;3;No;Travel_Rarely;3
+450;1665;Indah Utama Firmansyah;Female;Surabaya;39;Married;8;Business;Business Analyst;1;8;1;8;3;0;7;3;11;3;3;3;3;1;No;Travel_Frequently;3
+451;1666;Joko Hidayat;Male;Surabaya;31;Single;2;Technology;Technopreneur;2;10;4;6;5;0;5;3;13;3;2;4;2;3;Yes;Travel_Rarely;4
+452;1667;Maya Surya;Female;Sidoarjo;42;Married;24;Data;Business Analyst;3;10;1;10;9;5;8;4;21;3;4;1;5;4;Yes;Travel_Rarely;2
+453;1668;Dwi Permata Wijaya;Male;Sidoarjo;45;Married;2;Business;Business Development;2;9;0;8;7;3;7;3;19;3;4;2;3;2;No;Travel_Rarely;4
+454;1669;Lukman Permata Setiawan;Male;Pasuruan;26;Divorced;17;Technology;Technopreneur;1;8;0;7;7;1;0;3;11;3;2;3;2;2;Yes;Travel_Frequently;2
+455;1670;Lukman Saputri Firmansyah;Male;Pasuruan;29;Divorced;19;Data;Product Manager;2;8;4;3;2;1;2;3;12;3;4;4;2;2;No;Travel_Rarely;4
+456;1671;Lukman Ramadhan;Male;Pasuruan;33;Divorced;1;Technology;Project Manager;4;10;4;6;1;0;5;3;19;4;1;3;2;3;No;Travel_Rarely;3
+457;1673;Joko Kusuma Ramadhan;Male;Surabaya;31;Divorced;7;Technology;Digital Marketing;3;10;9;5;4;0;1;4;21;2;3;4;3;3;No;Travel_Rarely;2
+458;1674;Lestari Wijaya;Female;Mojokerto;18;Single;5;Technology;Product Manager;1;0;1;0;0;0;0;3;14;3;2;2;3;4;Yes;Travel_Frequently;3
+459;1675;Ayu Ningsih Setiawan;Female;Kediri;40;Divorced;28;Technology;Project Manager;3;20;3;1;0;0;1;3;15;1;3;1;2;3;No;Non-Travel;3
+460;1676;Cahyo Ramadhan;Male;Pasuruan;41;Single;2;Business;Business Development;2;10;2;8;7;0;7;3;17;2;1;3;3;1;Yes;Non-Travel;3
+461;1677;Fitri Permata Purnama;Female;Blitar;26;Divorced;29;Data;Product Manager;2;8;5;0;0;0;0;3;12;3;1;3;5;1;No;Travel_Rarely;3
+462;1678;Ilham Hidayat;Male;Mojokerto;35;Single;1;Data;Project Manager;2;5;1;5;4;0;3;3;16;3;1;3;3;4;No;Travel_Rarely;3
+463;1680;Nugroho Hidayat;Male;Malang;34;Single;21;Technology;Product Manager;2;10;1;10;7;5;7;3;12;4;4;4;3;4;No;Travel_Rarely;3
+464;1681;Dewi Ningsih Maulana;Female;Mojokerto;26;Single;24;Technology;Project Manager;1;1;1;1;0;0;0;3;18;1;3;4;3;2;Yes;Travel_Rarely;1
+465;1682;Cahyo Kusnadi;Male;Malang;37;Single;1;Technology;Project Manager;3;12;4;6;5;1;2;3;17;3;2;4;3;4;No;Travel_Rarely;4
+466;1683;Adi Santoso Surya;Male;Sidoarjo;46;Married;18;Technology;Technopreneur;3;28;5;2;2;1;2;3;11;3;1;3;3;4;No;Travel_Frequently;2
+467;1684;Kartika Saputri Prakoso;Female;Kediri;41;Married;2;Business;Business Development;4;22;7;18;16;11;8;3;16;3;2;1;2;2;No;Travel_Rarely;3
+468;1687;Ilham Wijaya;Male;Mojokerto;37;Divorced;9;Technology;Business Development;3;9;1;9;5;7;7;3;13;3;1;2;6;4;No;Non-Travel;3
+469;1689;Indah Prakoso;Female;Lamongan;52;Divorced;6;Technology;Technopreneur;2;18;3;10;9;6;9;3;12;3;4;1;3;2;Yes;Travel_Rarely;3
+470;1691;Fitri Utama Santoso;Female;Kediri;32;Married;11;Technology;Product Manager;2;6;8;4;2;1;2;3;12;4;4;3;2;4;No;Non-Travel;3
+471;1692;Adi Maulana;Male;Jember;24;Married;24;Technology;Product Manager;1;3;0;2;2;2;1;3;13;3;4;4;3;3;No;Travel_Frequently;3
+472;1693;Cahyo Permata Firmansyah;Male;Mojokerto;38;Married;10;Business;Digital Marketing;2;18;3;1;0;0;0;3;19;3;3;3;4;3;No;Travel_Rarely;3
+473;1694;Ayu Firmansyah;Female;Lamongan;37;Married;1;Business;Digital Marketing;2;8;6;6;5;4;3;3;12;3;2;2;2;2;No;Travel_Rarely;2
+474;1696;Bella Anggraini Firmansyah;Female;Blitar;49;Divorced;18;Business;Digital Marketing;5;31;1;31;9;0;9;3;17;2;4;3;5;3;Yes;Travel_Rarely;3
+475;1697;Fajar Santoso Kusnadi;Male;Pasuruan;24;Married;23;Technology;Product Manager;1;6;1;6;5;1;4;3;11;4;2;4;3;2;Yes;Travel_Rarely;3
+476;1698;Hani Rahmawati Ramadhan;Female;Probolinggo;26;Married;28;Business;Digital Marketing;2;6;1;5;3;1;4;4;20;3;1;2;5;4;No;Travel_Rarely;4
+477;1700;Fitri Permata Santoso;Female;Probolinggo;24;Married;17;Business;Business Development;1;1;1;1;0;0;0;4;21;2;4;2;2;4;No;Travel_Rarely;3
+478;1701;Cahyo Prakoso;Male;Madiun;50;Married;3;Business;Business Analyst;5;32;1;32;5;10;7;3;11;3;1;2;2;3;No;Travel_Frequently;3
+479;1702;Fajar Santoso Ramadhan;Male;Blitar;25;Married;13;Data;Business Analyst;1;7;1;7;4;0;6;3;11;3;2;3;1;3;No;Travel_Rarely;3
+480;1703;Dwi Santoso;Male;Gresik;24;Married;7;Business;Business Development;1;6;1;6;3;1;2;3;16;3;1;3;4;4;Yes;Travel_Frequently;3
+481;1704;Kurniawan Utama Setiawan;Male;Malang;30;Married;12;Business;Business Analyst;1;1;1;1;0;0;0;3;18;2;2;1;2;3;No;Travel_Frequently;4
+482;1706;Jihan Saputri Wijaya;Female;Gresik;34;Married;1;Technology;Product Manager;1;6;1;6;5;1;3;3;13;2;2;4;3;4;Yes;Travel_Rarely;3
+483;1707;Joko Santoso Wibowo;Male;Jember;31;Divorced;13;Technology;Business Analyst;2;9;2;3;1;1;2;3;17;3;2;1;2;3;No;Travel_Rarely;1
+484;1708;Gita Firmansyah;Female;Pasuruan;35;Single;25;Technology;Technopreneur;2;9;4;3;2;0;2;3;14;2;1;4;3;4;No;Travel_Rarely;3
+485;1709;Nugroho Utama Wijaya;Male;Pasuruan;31;Divorced;6;Technology;Technopreneur;2;13;4;7;7;5;7;4;22;4;1;4;4;4;No;Travel_Rarely;4
+486;1710;Ilham Kusnadi;Male;Pasuruan;27;Divorced;6;Data;Business Analyst;1;6;0;5;3;0;3;3;12;2;1;3;5;3;No;Travel_Rarely;2
+487;1712;Bella Kusuma Kusnadi;Female;Madiun;37;Married;2;Data;Business Analyst;2;17;4;3;0;1;0;3;11;3;4;3;3;3;Yes;Travel_Rarely;2
+488;1714;Adi Wijaya Prakoso;Male;Mojokerto;20;Single;1;Technology;Project Manager;1;1;1;1;0;0;0;3;13;2;4;2;0;4;No;Travel_Rarely;4
+489;1716;Ilham Wati Wibowo;Male;Mojokerto;42;Married;2;Technology;Technopreneur;2;10;1;10;2;2;2;3;13;3;3;4;4;2;No;Travel_Rarely;3
+490;1718;Maya Saputra Hidayat;Female;Gresik;43;Divorced;6;Business;Business Analyst;4;21;4;1;0;0;0;3;14;2;2;4;3;3;Yes;Travel_Rarely;2
+491;1719;Nugroho Saputra Santoso;Male;Surabaya;38;Single;1;Business;Business Development;1;8;3;0;0;0;0;3;17;3;3;1;3;4;No;Travel_Rarely;2
+492;1720;Lestari Kusuma Firmansyah;Female;Sidoarjo;43;Divorced;9;Data;Business Analyst;2;10;3;8;7;4;7;3;13;3;4;3;3;2;Yes;Travel_Frequently;3
+493;1721;Jihan Saputra Wibowo;Female;Pasuruan;48;Married;1;Technology;Digital Marketing;4;21;7;3;2;0;2;3;11;2;4;1;3;1;No;Travel_Rarely;1
+494;1722;Lukman Saputri Maulana;Male;Pasuruan;44;Single;1;Technology;Product Manager;2;10;4;2;2;0;2;3;11;2;1;3;1;2;No;Travel_Rarely;4
+495;1724;Dwi Ramadhan;Male;Surabaya;34;Divorced;14;Business;Digital Marketing;1;8;1;8;2;0;6;3;18;3;3;3;3;4;Yes;Travel_Rarely;3
+496;1725;Lestari Ramadhan;Female;Mojokerto;27;Divorced;2;Technology;Project Manager;1;5;0;4;3;0;2;3;11;3;3;1;3;2;No;Travel_Rarely;3
+497;1727;Fajar Maulana;Male;Malang;21;Single;22;Technology;Technopreneur;1;3;1;3;2;1;2;3;11;3;3;3;2;3;No;Travel_Rarely;3
+498;1728;Lukman Kusuma Wijaya;Male;Probolinggo;44;Married;3;Data;Business Analyst;5;26;4;2;2;0;1;3;12;3;4;4;2;1;Yes;Travel_Rarely;4
+499;1729;Ayu Pratama Prakoso;Female;Mojokerto;22;Married;6;Technology;Project Manager;1;3;0;2;2;2;2;4;20;3;1;3;3;4;No;Travel_Rarely;3
+500;1731;Nugroho Kusnadi;Male;Gresik;33;Divorced;8;Data;Product Manager;2;6;0;5;0;1;2;3;12;3;3;3;3;4;No;Travel_Rarely;3
+501;1732;Nadia Hidayat;Female;Pasuruan;32;Married;9;Technology;Technopreneur;2;6;1;6;4;0;5;3;12;3;1;4;2;4;Yes;Travel_Rarely;2
+502;1733;Eka Rahmawati Wibowo;Female;Jember;30;Divorced;3;Technology;Project Manager;1;1;1;1;0;0;0;4;20;3;3;3;2;3;No;Travel_Frequently;3
+503;1734;Adi Anggraini Wibowo;Male;Lamongan;53;Single;1;Data;Business Analyst;2;18;7;14;7;8;10;4;20;3;4;1;2;4;No;Travel_Rarely;4
+504;1735;Joko Rahmawati Ramadhan;Male;Gresik;34;Married;1;Business;Technopreneur;1;10;1;10;9;8;8;3;12;3;2;4;4;4;No;Travel_Rarely;2
+505;1736;Nadia Pratama Maulana;Female;Surabaya;45;Married;26;Business;Business Development;2;5;2;1;1;0;0;3;14;3;1;1;4;4;No;Travel_Frequently;3
+506;1737;Fajar Kusuma Wijaya;Male;Blitar;26;Married;6;Business;Project Manager;1;3;1;3;2;0;2;3;13;3;3;4;2;3;Yes;Travel_Rarely;3
+507;1739;Maya Santoso Setiawan;Female;;37;Married;3;Data;Product Manager;3;10;1;10;7;7;8;3;15;3;3;3;2;3;No;Travel_Rarely;3
+508;1740;Hani Firmansyah;Female;Malang;29;Married;3;Data;Business Analyst;2;6;1;6;0;1;2;3;14;3;2;3;5;1;No;Travel_Rarely;2
+509;1744;Gilang Saputri Maulana;Male;Pasuruan;35;Single;6;Data;Business Analyst;2;17;1;17;11;11;8;3;13;1;2;4;3;2;No;Travel_Rarely;3
+510;1745;Dwi Anggraini Maulana;Male;;33;Divorced;6;Business;Business Development;2;15;3;13;11;4;7;4;23;3;3;4;2;3;No;Travel_Frequently;1
+511;1746;Hani Kusuma Setiawan;Female;Surabaya;54;Married;19;Business;Technopreneur;3;16;2;9;7;7;1;3;15;3;3;2;1;3;No;Travel_Rarely;4
+512;1747;Dwi Saputri Purnama;Male;Lamongan;36;Divorced;9;Business;Business Development;2;13;2;3;2;0;2;3;11;2;2;2;2;3;Yes;Travel_Rarely;3
+513;1749;Kurniawan Utama Wijaya;Male;Madiun;27;Single;3;Data;Digital Marketing;1;5;0;4;2;1;1;3;13;2;1;4;0;4;No;Travel_Rarely;3
+514;1751;Cahyo Santoso;Male;Blitar;20;Single;10;Data;Business Analyst;1;1;1;1;0;1;1;3;11;3;4;3;5;4;Yes;Travel_Rarely;3
+515;1752;Gilang Hidayat;Male;Pasuruan;33;Single;3;Business;Business Development;1;10;1;10;8;9;7;3;11;3;1;1;3;1;Yes;Travel_Frequently;3
+516;1753;Nadia Santoso Ramadhan;Female;Pasuruan;35;Married;3;Data;Business Analyst;1;1;1;1;0;0;0;3;18;2;3;3;3;3;No;Non-Travel;3
+517;1754;Budi Rahmawati Maulana;Male;Lamongan;23;Married;4;Data;Product Manager;1;5;2;3;2;0;2;3;16;4;1;1;3;1;No;Travel_Rarely;4
+518;1755;Indah Ramadhan;Female;Sidoarjo;25;Married;8;Business;Business Analyst;2;4;0;3;2;1;2;4;22;4;4;2;4;3;No;Travel_Rarely;3
+519;1756;Mahendra Wijaya Santoso;Male;Malang;38;Single;7;Business;Business Development;2;8;0;7;7;0;5;4;20;2;4;4;2;1;No;Travel_Rarely;3
+520;1757;Jihan Kusnadi;Female;Sidoarjo;29;Divorced;1;Data;Product Manager;1;10;1;10;7;2;8;3;18;1;2;4;5;4;No;Travel_Frequently;3
+521;1758;Joko Rahmawati Kusnadi;Male;Lamongan;48;Married;2;Data;Technopreneur;2;12;3;2;2;2;2;3;12;4;2;2;3;4;No;Travel_Rarely;3
+522;1760;Eka Santoso;Female;Sidoarjo;27;Divorced;3;Data;Business Analyst;2;6;1;6;5;0;4;4;20;4;4;4;3;2;Yes;Travel_Frequently;3
+523;1761;Prasetyo Wibowo;Male;Madiun;37;Single;10;Data;Product Manager;1;4;3;1;0;0;0;3;17;4;4;4;2;1;No;Travel_Rarely;3
+524;1762;Dwi Hidayat;Male;Blitar;50;Married;28;Business;Digital Marketing;1;20;1;20;8;3;8;3;11;4;4;3;3;3;Yes;Travel_Rarely;3
+525;1763;Gita Anggraini Prakoso;Female;Kediri;34;Single;9;Technology;Product Manager;3;9;1;8;7;7;7;3;14;2;4;2;3;2;No;Travel_Rarely;4
+526;1764;Ilham Purnama;Male;Sidoarjo;24;Single;3;Data;Business Analyst;2;4;9;2;2;2;0;3;14;3;1;3;3;1;No;Travel_Rarely;3
+527;1766;Indah Saputri Setiawan;Female;Blitar;39;Single;2;Technology;Technopreneur;2;20;1;20;7;11;10;3;11;2;4;3;4;1;No;Travel_Rarely;3
+528;1767;Lestari Utama Prakoso;Female;Jember;32;Single;10;Business;Business Analyst;2;10;1;10;7;0;8;3;12;3;4;4;2;4;No;Travel_Rarely;2
+529;1768;Fajar Permata Surya;Male;Malang;50;Married;8;Business;Digital Marketing;2;18;3;4;3;1;3;3;14;3;2;3;4;1;Yes;Travel_Frequently;3
+530;1770;Adi Anggraini Ramadhan;Male;Madiun;38;Single;1;Business;Business Analyst;2;10;0;9;7;1;8;3;13;4;2;4;4;3;No;Travel_Rarely;2
+531;1771;Gita Wijaya;Female;Gresik;27;Married;1;Technology;Project Manager;3;9;1;9;7;0;7;3;11;3;3;1;3;4;No;Travel_Rarely;3
+532;1772;Mahendra Kusnadi;Male;Kediri;32;Single;3;Technology;Product Manager;3;10;3;7;7;7;7;3;15;3;3;4;6;4;No;Travel_Rarely;3
+533;1774;Hani Wibowo;Female;Surabaya;47;Single;14;Business;Business Development;2;20;2;7;7;1;7;3;12;3;4;1;2;4;No;Travel_Rarely;3
+534;1775;Fitri Kusuma Wibowo;Female;Pasuruan;40;Married;5;Technology;Product Manager;3;20;5;18;13;1;12;4;21;2;4;1;2;3;Yes;Travel_Frequently;3
+535;1778;Nugroho Wati Surya;Male;Madiun;53;Married;7;Data;Product Manager;4;32;3;5;1;1;3;3;19;4;3;3;3;3;No;Travel_Rarely;3
+536;1779;Prasetyo Permata Ramadhan;Male;Pasuruan;41;Divorced;10;Data;Business Analyst;5;23;3;21;6;12;6;3;15;2;2;4;2;2;No;Travel_Rarely;2
+537;1780;Nadia Ningsih Ramadhan;Female;Madiun;60;Single;16;Technology;Project Manager;2;10;8;2;2;2;2;3;14;3;1;1;1;4;No;Travel_Rarely;3
+538;1782;Maya Pratama Surya;Female;Probolinggo;27;Divorced;10;Business;Business Development;3;9;1;9;7;1;7;4;21;3;4;1;4;3;No;Travel_Frequently;2
+539;1783;Gita Wati Kusnadi;Female;Madiun;41;Married;1;Technology;Technopreneur;5;22;1;22;7;2;10;3;12;2;4;3;3;2;No;Travel_Rarely;3
+540;1784;Budi Kusuma Maulana;Male;Jember;50;Married;8;Data;Product Manager;1;4;7;2;2;2;2;3;15;3;4;2;2;4;No;Travel_Rarely;3
+541;1786;Bella Firmansyah;Female;Probolinggo;28;Single;1;Technology;Technopreneur;1;10;7;7;7;3;7;3;13;1;1;2;4;4;Yes;Travel_Rarely;3
+542;1787;Fitri Santoso Maulana;Female;Probolinggo;36;Married;8;Business;Digital Marketing;3;10;9;8;7;0;5;3;14;4;1;1;2;1;No;Non-Travel;3
+543;1789;Maya Saputra Kusnadi;Female;Kediri;38;Single;1;Business;Business Analyst;3;10;4;1;0;0;0;3;14;3;3;3;4;4;Yes;Travel_Rarely;4
+544;1790;Kurniawan Wati Surya;Male;Surabaya;44;Single;24;Technology;Technopreneur;1;9;2;5;2;1;4;3;14;1;1;3;5;3;No;Non-Travel;3
+545;1792;Dewi Maulana;Female;Sidoarjo;47;Divorced;3;Business;Digital Marketing;4;28;9;22;2;11;13;3;12;3;4;3;2;4;Yes;Travel_Frequently;2
+546;1794;Gilang Rahmawati Firmansyah;Male;Kediri;30;Divorced;27;Data;Business Analyst;2;10;7;8;7;7;7;4;23;3;3;4;2;4;No;Travel_Rarely;2
+547;1797;Eko Santoso Ramadhan;Male;Blitar;29;Single;10;Data;Digital Marketing;1;1;1;1;0;0;0;3;11;3;3;3;6;3;No;Travel_Rarely;3
+548;1798;Hadi Utama Ramadhan;Male;Mojokerto;42;Divorced;19;Technology;Project Manager;1;7;6;2;2;2;2;3;12;4;3;3;2;4;Yes;Travel_Frequently;3
+549;1799;Bella Santoso;Female;Mojokerto;43;Married;15;Technology;Project Manager;2;7;3;2;2;2;2;3;18;2;4;4;5;3;No;Travel_Frequently;3
+550;1800;Joko Saputra Ramadhan;Male;Malang;34;Single;8;Business;Business Development;2;10;3;5;1;4;3;3;11;3;2;3;2;4;No;Travel_Rarely;3
+551;1801;Dwi Ningsih Ramadhan;Male;Surabaya;23;Married;9;Technology;Business Analyst;1;5;1;4;3;0;2;3;14;3;2;1;2;4;No;Travel_Rarely;4
+552;1802;Ilham Wati Firmansyah;Male;Jember;39;Married;3;Data;Business Analyst;2;12;9;8;3;3;6;3;15;4;3;2;3;3;No;Travel_Rarely;1
+553;1803;Fajar Anggraini Ramadhan;Male;Pasuruan;56;Married;9;Business;Business Development;4;30;7;10;7;1;1;3;11;3;3;4;1;3;No;Travel_Rarely;2
+554;1804;Dewi Pratama Firmansyah;Female;Jember;40;Single;2;Business;Digital Marketing;1;5;0;4;2;2;3;4;20;2;4;4;2;4;Yes;Travel_Rarely;2
+555;1805;Ayu Rahmawati Surya;Female;Probolinggo;27;Single;7;Technology;Technopreneur;2;9;8;7;6;0;7;3;19;2;4;1;2;1;No;Travel_Rarely;1
+556;1807;Fitri Kusnadi;Female;Probolinggo;29;Divorced;10;Business;Business Analyst;1;2;1;2;2;2;2;3;14;3;4;2;2;4;No;Travel_Rarely;3
+557;1809;Hadi Wati Surya;Male;Mojokerto;53;Single;6;Data;Business Analyst;2;19;2;2;2;2;2;3;17;3;4;4;4;4;No;Travel_Rarely;3
+558;1812;Fajar Saputra Kusnadi;Male;Kediri;35;Divorced;2;Business;Business Analyst;2;16;2;1;0;0;0;3;11;3;4;1;2;1;No;Non-Travel;4
+559;1813;Bella Pratama Surya;Female;Madiun;32;Married;24;Business;Business Analyst;2;10;1;10;8;4;7;3;15;3;1;4;2;4;No;Travel_Frequently;3
+560;1814;Eka Wijaya;Female;Lamongan;38;Married;2;Technology;Project Manager;1;6;6;1;0;0;1;3;13;3;4;3;0;2;Yes;Travel_Rarely;1
+561;1815;Adi Pratama Surya;Male;Jember;34;Divorced;8;Technology;Project Manager;2;7;3;0;0;0;0;3;14;3;2;1;3;3;No;Travel_Rarely;3
+562;1816;Fitri Utama Kusnadi;Female;Lamongan;52;Married;3;Business;Business Analyst;4;34;1;34;6;1;16;3;11;2;3;1;3;1;No;Travel_Rarely;4
+563;1818;Lukman Pratama Hidayat;Male;Malang;33;Single;1;Data;Business Analyst;1;10;1;10;9;7;8;3;13;3;4;4;2;3;Yes;Travel_Rarely;2
+564;1821;Prasetyo Hidayat;Male;Madiun;25;Single;26;Technology;Technopreneur;2;6;1;6;5;1;4;4;23;3;3;4;5;2;No;Travel_Rarely;2
+565;1822;Lukman Santoso Wijaya;Male;Lamongan;45;Single;2;Data;Product Manager;2;9;0;8;7;3;1;3;13;1;2;3;3;1;No;Travel_Rarely;3
+566;1823;Mahendra Utama Firmansyah;Male;Pasuruan;23;Single;10;Business;Digital Marketing;1;2;1;2;2;0;2;3;18;4;1;3;3;4;No;Travel_Rarely;3
+567;1824;Gilang Saputri Hidayat;Male;Pasuruan;47;Single;27;Technology;Business Analyst;2;8;4;5;4;1;3;3;12;4;2;3;2;4;Yes;Travel_Frequently;3
+568;1826;Ilham Surya;Male;Lamongan;34;Single;2;Business;Business Development;2;6;1;6;5;1;4;4;22;3;4;4;5;3;No;Travel_Rarely;3
+569;1827;Fitri Saputra Ramadhan;Female;Malang;55;Married;2;Business;Product Manager;5;24;5;5;2;1;4;3;13;3;4;1;2;4;Yes;Travel_Rarely;3
+570;1829;Cahyo Anggraini Santoso;Male;Pasuruan;36;Single;8;Business;Business Development;3;10;1;10;7;0;9;3;15;2;1;1;1;2;No;Non-Travel;3
+571;1830;Gita Saputra Maulana;Female;Pasuruan;52;Married;19;Data;Product Manager;1;5;0;4;3;1;2;3;18;3;4;4;3;1;No;Non-Travel;3
+572;1833;Gilang Wati Kusnadi;Male;Jember;26;Divorced;1;Technology;Product Manager;1;5;3;2;2;2;0;3;14;1;1;4;2;1;No;Travel_Frequently;3
+573;1834;Eka Saputri Prakoso;Female;Lamongan;29;Married;27;Technology;Business Development;2;11;4;8;7;1;1;3;12;3;2;3;3;1;No;Travel_Rarely;2
+574;1835;Eka Ramadhan;Female;Probolinggo;26;Single;8;Technology;Product Manager;2;6;6;4;3;1;2;3;17;2;4;1;2;3;No;Travel_Rarely;2
+575;1836;Gilang Ningsih Prakoso;Male;Lamongan;34;Single;1;Business;Digital Marketing;1;10;2;4;2;1;3;3;16;4;2;4;2;3;No;Travel_Rarely;3
+576;1837;Citra Kusnadi;Female;Madiun;54;Divorced;19;Business;Business Development;2;9;9;5;3;1;4;3;11;3;4;1;4;2;Yes;Travel_Rarely;3
+577;1839;Hani Wati Prakoso;Female;Probolinggo;27;Married;8;Data;Product Manager;2;5;0;4;2;1;1;3;19;3;3;4;3;2;No;Travel_Frequently;3
+578;1842;Joko Pratama Surya;Male;Probolinggo;37;Divorced;10;Data;Product Manager;1;6;0;5;3;4;3;3;13;3;4;1;3;2;Yes;Travel_Rarely;2
+579;1844;Mahendra Prakoso;Male;Malang;38;Single;2;Business;Business Development;2;17;6;15;7;4;12;3;12;4;1;1;2;4;Yes;Travel_Frequently;3
+580;1845;Dewi Ningsih Surya;Female;Kediri;34;Single;2;Technology;Technopreneur;1;6;1;6;5;1;3;3;11;2;3;1;3;3;No;Travel_Rarely;3
+581;1847;Kartika Wati Surya;Female;Sidoarjo;35;Married;8;Business;Digital Marketing;1;3;1;3;2;0;2;3;16;3;1;4;1;2;No;Travel_Rarely;2
+582;1849;Budi Santoso;Male;Madiun;30;Married;1;Business;Digital Marketing;1;7;3;2;2;0;2;4;21;1;4;3;2;3;No;Travel_Rarely;3
+583;1850;Fitri Wibowo;Female;Mojokerto;40;Married;2;Data;Product Manager;2;8;1;8;7;3;7;4;24;4;3;2;2;4;No;Travel_Frequently;3
+584;1852;Eko Rahmawati Ramadhan;Male;Surabaya;34;Married;8;Technology;Technopreneur;2;6;5;3;2;1;2;3;17;3;3;1;1;2;No;Travel_Rarely;3
+585;1853;Gita Utama Maulana;Female;Gresik;42;Divorced;8;Data;Business Analyst;5;24;1;24;7;14;9;3;13;3;2;4;4;2;No;Travel_Frequently;2
+586;1854;Mahendra Wibowo;Male;Jember;23;Married;6;Data;Product Manager;1;1;1;0;0;0;0;4;21;4;3;1;2;3;Yes;Travel_Rarely;3
+587;1856;Dwi Rahmawati Maulana;Male;Madiun;24;Divorced;9;Technology;Project Manager;1;1;1;1;0;0;0;3;11;2;3;2;4;3;No;Non-Travel;3
+588;1857;Dewi Utama Santoso;Female;Mojokerto;52;Married;11;Business;Business Analyst;2;9;8;5;2;1;4;4;20;3;4;3;3;2;No;Travel_Rarely;3
+589;1858;Bella Rahmawati Surya;Female;Gresik;50;Married;2;Data;Business Development;4;30;5;4;3;0;3;3;16;3;3;3;3;4;No;Travel_Rarely;3
+590;1859;Gita Saputri Purnama;Female;Lamongan;29;Married;1;Data;Digital Marketing;1;1;1;1;0;0;0;3;11;2;2;1;1;4;Yes;Travel_Rarely;3
+591;1860;Jihan Utama Firmansyah;Female;Probolinggo;33;Married;7;Data;Business Analyst;3;14;0;13;9;3;7;3;11;3;3;3;3;4;No;Travel_Rarely;4
+592;1862;Dwi Wati Purnama;Male;Jember;33;Single;16;Data;Product Manager;2;6;5;3;2;0;2;3;15;3;1;1;3;3;No;Travel_Rarely;3
+593;1863;Lukman Santoso Wibowo;Male;Blitar;47;Married;2;Business;Digital Marketing;4;26;1;26;14;3;0;3;11;3;3;4;3;3;Yes;Travel_Rarely;2
+594;1864;Putri Wijaya Maulana;Female;Malang;36;Married;1;Technology;Technopreneur;2;10;0;9;7;0;5;3;15;3;3;2;2;1;No;Travel_Rarely;3
+595;1865;Hadi Wati Firmansyah;Male;Lamongan;29;Married;23;Technology;Project Manager;1;10;1;10;7;0;7;4;24;4;3;3;3;3;No;Travel_Rarely;3
+596;1866;Adi Saputri Surya;Male;Gresik;58;Single;2;Data;Product Manager;5;40;7;31;15;13;8;3;12;3;4;2;2;4;Yes;Travel_Rarely;3
+597;1867;Kartika Kusuma Wibowo;Female;Mojokerto;35;Single;1;Technology;Product Manager;1;7;3;2;2;2;2;3;13;4;4;3;0;3;No;Travel_Rarely;3
+598;1868;Budi Kusuma Santoso;Male;Surabaya;42;Married;1;Business;Business Analyst;2;8;9;4;3;0;2;3;13;2;4;4;4;4;Yes;Travel_Rarely;3
+599;1869;Nugroho Santoso Santoso;Male;Pasuruan;28;Single;2;Business;Business Development;1;5;6;2;2;2;1;3;17;3;3;3;3;4;No;Travel_Rarely;2
+600;1870;Ilham Utama Firmansyah;Male;Blitar;36;Married;13;Business;Product Manager;1;8;4;5;2;0;4;3;13;3;3;2;2;2;No;Travel_Rarely;3
+601;1871;Lukman Wijaya;Male;Malang;32;Married;4;Technology;Project Manager;2;14;1;14;13;6;8;3;12;2;3;3;3;3;No;Travel_Rarely;3
+602;1873;Jihan Wibowo;Female;Malang;40;Single;16;Business;Digital Marketing;2;10;6;1;0;0;0;3;14;2;1;3;6;4;No;Travel_Frequently;3
+603;1875;Ayu Saputra Prakoso;Female;Sidoarjo;30;Single;2;Business;Business Analyst;2;12;5;0;0;0;0;4;24;2;3;4;4;2;Yes;Travel_Rarely;2
+604;1876;Citra Santoso Surya;Female;Madiun;45;Single;2;Business;Business Analyst;1;1;1;1;0;0;0;3;14;2;2;3;3;4;No;Travel_Rarely;3
+605;1878;Eko Maulana;Male;Malang;42;Married;29;Data;Business Analyst;2;10;1;9;8;7;8;3;13;3;2;2;3;4;No;Travel_Rarely;2
+606;1880;Ilham Wijaya Setiawan;Male;Sidoarjo;38;Divorced;12;Business;Business Development;2;13;2;4;3;1;2;3;15;2;1;1;3;3;No;Travel_Frequently;2
+607;1881;Bella Ramadhan;Female;Jember;34;Single;16;Data;Business Analyst;1;6;1;5;2;1;3;3;16;2;3;4;3;3;No;Travel_Frequently;3
+608;1882;Joko Wibowo;Male;Probolinggo;49;Married;11;Business;Business Development;3;9;1;9;8;7;7;3;18;3;3;4;3;1;No;Travel_Rarely;4
+609;1883;Gita Anggraini Kusnadi;Female;Gresik;55;Single;2;Business;Business Analyst;2;12;4;9;7;7;3;3;16;3;3;4;3;3;No;Travel_Rarely;2
+610;1885;Lukman Anggraini Maulana;Male;Jember;43;Married;14;Business;Business Analyst;4;22;6;4;1;1;0;4;24;3;2;1;3;3;No;Travel_Rarely;3
+611;1886;Gilang Firmansyah;Male;;27;Divorced;5;Data;Business Analyst;3;9;1;9;8;0;8;3;16;2;3;4;3;2;Yes;Travel_Rarely;3
+612;1888;Nugroho Kusuma Hidayat;Male;Pasuruan;35;Single;7;Data;Product Manager;3;17;3;8;5;1;6;4;21;3;3;3;3;2;No;Travel_Rarely;4
+613;1890;Maya Wati Maulana;Female;Madiun;28;Married;2;Business;Digital Marketing;2;8;1;8;7;7;5;4;20;3;2;2;2;1;Yes;Travel_Rarely;3
+614;1892;Nadia Anggraini Surya;Female;Probolinggo;34;Married;3;Business;Business Development;1;4;0;3;2;0;2;3;19;3;3;4;1;3;No;Travel_Rarely;1
+615;1893;Fajar Wati Prakoso;Male;Blitar;26;Married;5;Technology;Product Manager;1;8;1;8;7;1;7;3;14;2;3;3;2;1;Yes;Travel_Frequently;3
+616;1898;Lestari Permata Firmansyah;Female;Mojokerto;27;Married;3;Business;Business Analyst;1;0;1;0;0;0;0;3;11;3;4;4;6;3;No;Non-Travel;2
+617;1900;Mahendra Saputra Surya;Male;;51;Married;26;Data;Business Analyst;4;29;2;20;6;4;17;3;14;3;1;3;2;3;No;Travel_Rarely;2
+618;1903;Putri Kusuma Ramadhan;Female;Kediri;44;Single;4;Technology;Project Manager;2;10;9;5;2;2;3;3;12;3;4;2;2;4;No;Travel_Rarely;2
+619;1905;Lestari Anggraini Wijaya;Female;Madiun;25;Single;2;Technology;Product Manager;1;6;7;4;3;0;1;3;13;4;1;1;3;3;No;Travel_Rarely;2
+620;1907;Maya Wijaya Santoso;Female;Kediri;33;Divorced;1;Data;Technopreneur;2;9;1;9;8;0;8;4;22;4;1;1;5;1;No;Travel_Rarely;3
+621;1908;Prasetyo Saputri Kusnadi;Male;Lamongan;35;Single;27;Data;Product Manager;1;6;1;6;5;1;1;3;11;2;3;1;3;4;No;Travel_Rarely;2
+622;1909;Hadi Utama Firmansyah;Male;Surabaya;36;Married;1;Technology;Project Manager;2;18;1;18;14;4;11;3;14;3;2;4;1;4;Yes;Travel_Rarely;2
+623;1911;Indah Anggraini Wibowo;Female;Blitar;32;Divorced;13;Technology;Product Manager;2;8;2;5;2;0;3;3;11;3;2;4;3;3;No;Travel_Rarely;2
+624;1912;Nugroho Santoso Ramadhan;Male;Kediri;30;Divorced;5;Technology;Project Manager;1;10;9;5;4;0;3;3;12;2;2;4;3;2;No;Travel_Frequently;2
+625;1915;Kartika Pratama Purnama;Female;Mojokerto;53;Married;7;Technology;Technopreneur;3;35;7;5;2;0;4;3;18;2;1;4;3;4;Yes;Travel_Rarely;3
+626;1916;Jihan Saputra Santoso;Female;Pasuruan;45;Divorced;9;Technology;Project Manager;3;18;4;5;4;0;2;3;12;3;4;1;2;3;Yes;Travel_Rarely;3
+627;1918;Fajar Utama Maulana;Male;Malang;32;Married;8;Business;Digital Marketing;2;9;5;5;3;1;3;3;12;4;3;3;3;3;No;Travel_Rarely;2
+628;1922;Eko Kusnadi;Male;Jember;52;Married;25;Data;Product Manager;4;31;3;9;8;0;0;4;22;2;3;4;3;3;No;Travel_Frequently;3
+629;1924;Maya Rahmawati Ramadhan;Female;Kediri;37;Divorced;16;Technology;Business Development;2;9;4;1;0;0;0;3;19;2;4;3;2;4;No;Travel_Rarely;3
+630;1927;Prasetyo Setiawan;Male;Probolinggo;28;Divorced;8;Data;Product Manager;1;6;1;5;1;0;4;3;13;2;2;4;6;4;No;Travel_Rarely;3
+631;1928;Bella Wijaya Ramadhan;Female;Pasuruan;22;Married;1;Business;Business Development;2;4;6;2;2;2;2;4;22;2;4;4;2;1;No;Travel_Rarely;1
+632;1929;Joko Rahmawati Purnama;Male;Sidoarjo;44;Married;8;Business;Business Analyst;1;10;2;3;2;0;2;4;24;4;1;4;2;3;Yes;Travel_Rarely;2
+633;1931;Indah Wijaya Wijaya;Female;Surabaya;42;Single;2;Business;Business Development;1;8;5;2;1;2;2;3;14;3;2;4;2;4;Yes;Travel_Frequently;3
+634;1932;Prasetyo Utama Hidayat;Male;Gresik;36;Married;8;Technology;Technopreneur;1;6;0;5;4;0;3;4;21;2;1;1;3;3;No;Travel_Rarely;3
+635;1933;Gilang Permata Purnama;Male;Gresik;25;Married;3;Business;Business Analyst;2;5;1;5;3;0;3;3;18;3;3;1;3;4;Yes;Travel_Rarely;3
+636;1934;Bella Wijaya Maulana;Female;Gresik;35;Married;9;Data;Product Manager;3;17;1;17;14;5;15;4;20;2;4;3;2;2;Yes;Travel_Rarely;3
+637;1935;Cahyo Kusuma Maulana;Male;Surabaya;35;Divorced;25;Data;Business Analyst;1;10;1;10;2;7;8;3;19;3;4;2;3;1;Yes;Travel_Frequently;2
+638;1936;Kurniawan Ningsih Firmansyah;Male;Blitar;32;Divorced;1;Business;Business Analyst;1;4;0;3;0;0;2;3;12;3;4;4;2;2;No;Non-Travel;3
+639;1937;Eka Utama Purnama;Female;Pasuruan;25;Married;4;Business;Project Manager;2;5;1;5;2;0;3;3;12;2;3;1;1;1;No;Travel_Rarely;4
+640;1938;Fajar Permata Ramadhan;Male;Jember;49;Married;1;Technology;Technopreneur;1;7;2;4;2;0;2;3;16;3;3;1;2;2;No;Travel_Rarely;3
+641;1939;Lukman Santoso Prakoso;Male;Probolinggo;24;Married;4;Technology;Project Manager;1;6;0;5;2;3;4;3;17;2;1;4;2;4;No;Non-Travel;2
+642;1940;Dwi Santoso Firmansyah;Male;Mojokerto;32;Married;5;Business;Business Development;2;10;1;10;8;5;3;3;14;3;2;2;3;4;No;Travel_Frequently;3
+643;1941;Cahyo Kusuma Wijaya;Male;Blitar;38;Married;9;Technology;Technopreneur;1;3;0;2;2;1;2;3;19;2;2;2;3;4;No;Travel_Rarely;3
+644;1943;Fajar Kusnadi;Male;Sidoarjo;42;Married;3;Business;Digital Marketing;2;17;2;5;3;1;3;3;13;4;3;4;1;2;Yes;Travel_Rarely;2
+645;1944;Adi Wijaya Maulana;Male;Gresik;31;Married;11;Business;Business Development;1;8;3;6;4;0;2;3;19;3;4;4;2;2;Yes;Travel_Rarely;3
+646;1945;Dewi Saputra Firmansyah;Female;Kediri;29;Divorced;1;Technology;Product Manager;1;5;6;3;2;0;2;3;19;2;2;3;3;3;Yes;Travel_Rarely;3
+647;1947;Fajar Ningsih Prakoso;Male;Probolinggo;53;Married;8;Data;Product Manager;4;28;5;2;0;2;2;3;14;3;1;4;3;3;No;Travel_Rarely;3
+648;1948;Dewi Pratama Prakoso;Female;Madiun;35;Married;25;Business;Business Development;3;16;3;13;10;4;8;3;16;2;4;2;2;1;No;Travel_Rarely;3
+649;1949;Maya Rahmawati Kusnadi;Female;Malang;37;Married;21;Data;Product Manager;1;10;5;5;4;0;0;3;15;3;3;4;3;2;No;Travel_Frequently;3
+650;1950;Mahendra Ningsih Surya;Male;Blitar;53;Single;23;Data;Product Manager;4;33;6;12;9;3;8;3;18;3;4;4;0;3;No;Travel_Rarely;3
+651;1951;Nugroho Utama Surya;Male;;43;Married;1;Data;Product Manager;2;12;4;5;2;2;2;3;13;3;4;4;2;2;No;Travel_Frequently;2
+652;1952;Cahyo Wibowo;Male;Sidoarjo;47;Married;2;Business;Business Analyst;2;8;0;7;6;7;7;4;22;3;3;4;2;1;Yes;Travel_Rarely;3
+653;1954;Jihan Wati Firmansyah;Female;;37;Single;19;Data;Project Manager;3;10;1;10;0;0;9;3;13;3;1;2;2;4;Yes;Non-Travel;3
+654;1955;Nadia Ningsih Kusnadi;Female;Kediri;50;Divorced;2;Business;Business Development;4;31;1;31;6;14;7;3;11;3;1;1;3;4;No;Non-Travel;3
+655;1956;Dwi Wati Kusnadi;Male;Probolinggo;39;Married;2;Data;Business Analyst;2;13;8;5;4;0;4;3;11;2;4;4;2;3;No;Travel_Rarely;3
+656;1960;Eko Pratama Maulana;Male;Mojokerto;33;Divorced;3;Business;Business Analyst;1;7;3;4;3;0;3;3;11;3;4;2;4;3;Yes;Travel_Rarely;4
+657;1961;Nadia Rahmawati Prakoso;Female;Kediri;32;Single;25;Business;Business Analyst;1;1;1;1;0;0;1;4;24;3;1;4;2;3;Yes;Travel_Rarely;1
+658;1962;Nadia Utama Hidayat;Female;Malang;29;Divorced;7;Data;Product Manager;1;8;6;4;3;0;3;3;14;2;1;4;5;3;No;Travel_Rarely;3
+659;1965;Lestari Utama Firmansyah;Female;Mojokerto;44;Married;9;Data;Product Manager;1;8;1;8;7;7;1;3;13;3;2;1;0;4;Yes;Travel_Rarely;3
+660;1966;Lukman Wati Kusnadi;Male;Pasuruan;28;Single;5;Business;Business Analyst;2;4;1;4;2;0;2;3;14;3;1;4;3;2;No;Travel_Rarely;3
+661;1967;Citra Permata Ramadhan;Female;Kediri;58;Divorced;2;Technology;Project Manager;1;3;9;1;0;0;0;3;14;2;4;4;3;4;Yes;Travel_Frequently;2
+662;1968;Prasetyo Pratama Kusnadi;Male;Sidoarjo;43;Divorced;8;Technology;Technopreneur;2;4;4;1;0;0;0;4;21;3;1;2;2;3;No;Travel_Rarely;4
+663;1969;Prasetyo Kusnadi;Male;Gresik;20;Single;2;Business;Digital Marketing;1;2;1;2;2;0;2;3;13;2;3;3;3;4;No;Travel_Rarely;2
+664;1970;Nadia Wati Maulana;Female;Madiun;21;Single;18;Data;Business Analyst;1;1;1;1;0;0;0;3;19;3;4;4;3;1;No;Travel_Rarely;2
+665;1971;Lestari Saputri Purnama;Female;Surabaya;36;Married;14;Technology;Business Development;2;17;0;16;8;4;11;3;17;3;3;4;2;1;Yes;Travel_Rarely;2
+666;1972;Prasetyo Ningsih Wibowo;Male;Lamongan;47;Single;2;Technology;Business Analyst;1;3;1;3;2;1;2;3;18;2;4;4;3;1;Yes;Travel_Rarely;2
+667;1973;Dewi Ningsih Wijaya;Female;Surabaya;22;Married;3;Data;Product Manager;2;4;0;3;2;0;2;3;19;3;2;3;3;1;Yes;Travel_Rarely;4
+668;1974;Hani Wati Surya;Female;Madiun;41;Divorced;2;Technology;Product Manager;1;10;4;7;7;1;0;3;13;1;2;4;1;3;Yes;Travel_Rarely;2
+669;1975;Gita Saputri Prakoso;Female;Madiun;28;Divorced;9;Technology;Product Manager;1;6;5;2;2;2;2;3;18;3;3;3;2;2;No;Travel_Rarely;3
+670;1976;Indah Saputri Firmansyah;Female;Probolinggo;39;Married;6;Data;Product Manager;1;8;7;2;2;2;2;4;21;3;4;1;2;4;Yes;Travel_Rarely;1
+671;1979;Fajar Wibowo;Male;Lamongan;27;Single;4;Business;Business Development;1;1;1;1;1;0;0;3;19;3;2;3;2;3;No;Travel_Rarely;3
+672;1980;Maya Pratama Maulana;Female;Surabaya;34;Divorced;10;Business;Business Development;1;1;1;1;0;1;0;3;14;3;2;2;3;2;No;Travel_Rarely;3
+673;1981;Eka Saputri Setiawan;Female;Malang;42;Single;14;Data;Product Manager;2;10;7;5;4;0;3;3;17;2;3;3;6;1;No;Travel_Rarely;3
+674;1982;Citra Firmansyah;Female;Madiun;33;Single;1;Business;Digital Marketing;1;6;3;3;2;0;2;3;11;2;3;1;1;2;Yes;Travel_Rarely;3
+675;1985;Eko Ramadhan;Male;Blitar;58;Divorced;5;Data;Product Manager;3;24;2;6;0;0;4;3;13;2;3;2;3;4;Yes;Travel_Rarely;3
+676;1986;Budi Anggraini Surya;Male;Madiun;31;Married;7;Data;Product Manager;1;13;3;7;7;5;2;3;15;2;2;3;2;2;No;Travel_Rarely;4
+677;1987;Putri Saputra Firmansyah;Female;Surabaya;35;Married;21;Technology;Technopreneur;2;10;1;10;6;0;7;4;25;3;4;4;2;4;Yes;Travel_Rarely;1
+678;1989;Putri Saputri Purnama;Female;Madiun;49;Married;8;Data;Product Manager;3;29;4;26;9;1;7;3;11;3;1;2;3;3;No;Travel_Rarely;2
+679;1992;Eko Anggraini Setiawan;Male;Jember;48;Married;20;Data;Business Analyst;1;13;4;0;0;0;0;3;17;3;4;3;2;1;No;Travel_Rarely;2
+680;1993;Gita Santoso;Female;Malang;31;Married;20;Business;Business Development;2;9;1;9;8;0;0;3;13;3;4;3;2;4;No;Non-Travel;2
+681;1994;Indah Saputri Surya;Female;Blitar;36;Single;7;Data;Business Analyst;1;8;2;6;2;0;1;3;18;3;2;4;6;3;No;Travel_Rarely;3
+682;1995;Citra Wibowo;Female;Jember;38;Married;1;Technology;Project Manager;3;15;1;15;12;5;11;3;13;3;4;1;3;2;No;Travel_Rarely;3
+683;1996;Cahyo Pratama Purnama;Male;Lamongan;32;Married;1;Business;Product Manager;1;5;6;3;0;0;2;4;20;2;3;2;3;3;No;Non-Travel;3
+684;1997;Ilham Rahmawati Hidayat;Male;Probolinggo;25;Married;19;Technology;Technopreneur;1;1;1;1;0;0;0;3;18;2;3;2;2;3;Yes;Travel_Rarely;3
+685;1998;Fajar Saputra Ramadhan;Male;Probolinggo;40;Divorced;10;Business;Business Development;3;11;2;1;0;0;0;3;12;2;1;2;2;2;No;Travel_Rarely;2
+686;1999;Fajar Saputra Firmansyah;Male;Surabaya;26;Single;1;Technology;Project Manager;2;7;1;7;7;0;7;3;12;2;3;1;2;2;No;Travel_Frequently;3
+687;2000;Dewi Wati Setiawan;Female;Kediri;41;Single;6;Business;Business Development;1;20;2;18;13;2;17;3;13;3;4;1;3;3;Yes;Travel_Rarely;3
+688;2003;Ilham Utama Hidayat;Male;Probolinggo;36;Single;2;Data;Business Analyst;1;16;4;11;8;3;9;4;21;3;3;3;6;3;No;Travel_Rarely;3
+689;2007;Bella Kusuma Setiawan;Female;Lamongan;19;Single;21;Data;Business Analyst;1;1;1;1;0;0;0;3;13;2;4;2;3;2;Yes;Travel_Rarely;4
+690;2008;Dewi Rahmawati Setiawan;Female;Probolinggo;20;Single;4;Business;Business Development;1;1;1;1;0;0;0;3;19;3;1;1;2;2;No;Travel_Rarely;3
+691;2009;Mahendra Saputra Purnama;Male;Probolinggo;31;Married;12;Business;Business Analyst;2;10;0;9;7;8;5;3;11;3;4;4;2;3;Yes;Travel_Rarely;1
+692;2010;Indah Santoso Ramadhan;Female;Probolinggo;40;Divorced;9;Technology;Project Manager;1;3;8;1;1;0;0;3;14;3;4;2;2;4;Yes;Travel_Frequently;3
+693;2012;Dewi Kusuma Firmansyah;Female;Madiun;32;Married;3;Technology;Product Manager;2;8;1;8;7;6;3;3;12;3;3;1;2;3;No;Travel_Rarely;4
+694;2013;Prasetyo Wijaya Kusnadi;Male;Pasuruan;36;Married;3;Technology;Technopreneur;3;16;1;16;7;3;7;3;11;2;3;4;6;1;Yes;Travel_Rarely;3
+695;2014;Lukman Kusnadi;Male;Jember;33;Single;1;Data;Product Manager;2;6;0;5;0;1;4;3;14;2;2;4;3;1;No;Travel_Rarely;3
+696;2015;Lukman Utama Setiawan;Male;Lamongan;37;Married;1;Technology;Product Manager;3;17;5;14;1;11;7;3;11;2;1;3;2;3;No;Travel_Rarely;1
+697;2016;Ayu Wijaya;Female;Jember;45;Married;4;Business;Business Development;2;9;1;9;7;0;8;3;12;3;3;2;5;2;No;Non-Travel;2
+698;2017;Adi Kusuma Maulana;Male;Madiun;29;Married;20;Technology;Technopreneur;1;3;1;3;1;0;2;3;15;3;3;4;5;2;No;Travel_Frequently;3
+699;2018;Ayu Rahmawati Purnama;Female;Lamongan;35;Married;18;Data;Product Manager;2;5;1;5;2;1;0;3;16;3;3;3;3;2;No;Travel_Rarely;3
+700;2019;Nadia Utama Wibowo;Female;Gresik;52;Married;1;Technology;Product Manager;4;26;2;9;8;7;8;3;15;3;4;4;2;2;No;Travel_Rarely;2
+701;2020;Bella Purnama;Female;Madiun;58;Single;2;Data;Business Analyst;1;7;4;1;0;0;0;4;24;3;4;3;4;1;No;Travel_Rarely;3
+702;2021;Joko Saputra Wibowo;Male;Blitar;53;Divorced;2;Business;Business Development;4;22;6;17;13;15;2;3;13;3;3;3;3;3;No;Travel_Rarely;4
+703;2022;Joko Utama Ramadhan;Male;Gresik;30;Divorced;8;Business;Business Development;3;10;5;8;4;7;7;3;11;3;3;3;2;1;No;Travel_Rarely;4
+704;2023;Citra Saputra Setiawan;Female;Sidoarjo;38;Single;10;Business;Business Analyst;2;6;1;5;3;1;3;3;13;3;3;4;1;2;Yes;Non-Travel;3
+705;2024;Lestari Ningsih Wijaya;Female;Malang;35;Divorced;3;Data;Business Analyst;3;12;6;10;9;0;8;3;13;3;4;4;2;2;No;Travel_Rarely;3
+706;2025;Jihan Saputra Maulana;Female;Mojokerto;39;Single;2;Business;Project Manager;3;9;0;8;7;0;7;3;18;4;1;3;3;4;No;Travel_Rarely;3
+707;2026;Lestari Saputra Wijaya;Female;Madiun;40;Single;24;Technology;Product Manager;4;22;4;1;0;0;0;3;16;4;2;2;2;4;Yes;Non-Travel;2
+708;2027;Kartika Pratama Kusnadi;Female;Gresik;47;Divorced;16;Data;Project Manager;2;20;1;19;10;2;7;3;19;4;3;3;3;3;Yes;Travel_Frequently;4
+709;2031;Fajar Ningsih Purnama;Male;Surabaya;36;Divorced;8;Technology;Project Manager;2;12;4;7;7;0;7;3;13;3;1;4;3;4;No;Non-Travel;3
+710;2032;Indah Purnama;Female;Madiun;31;Single;9;Technology;Project Manager;1;4;0;3;2;1;2;4;22;2;3;1;0;1;Yes;Non-Travel;3
+711;2034;Fajar Firmansyah;Male;Kediri;33;Single;17;Technology;Product Manager;4;10;1;10;8;6;0;3;11;3;4;3;2;4;No;Non-Travel;3
+712;2035;Indah Santoso;Female;Sidoarjo;29;Single;10;Technology;Product Manager;1;3;6;0;0;0;0;4;20;2;4;1;5;3;Yes;Travel_Rarely;3
+713;2036;Citra Purnama;Female;Madiun;33;Single;13;Business;Digital Marketing;1;5;3;3;2;0;2;3;18;3;2;4;4;1;No;Travel_Rarely;3
+714;2037;Joko Anggraini Santoso;Male;Lamongan;45;Divorced;1;Business;Business Analyst;1;8;3;5;3;0;2;3;14;3;4;4;2;4;No;Travel_Rarely;3
+715;2038;Indah Kusuma Maulana;Female;Probolinggo;50;Divorced;1;Data;Product Manager;4;32;9;5;4;1;3;4;22;3;4;4;1;3;No;Travel_Rarely;2
+716;2040;Maya Ningsih Wijaya;Female;Jember;33;Married;1;Data;Business Analyst;2;6;1;6;5;1;2;3;13;4;3;2;2;1;Yes;Travel_Frequently;3
+717;2041;Budi Wati Kusnadi;Male;Madiun;41;Divorced;9;Technology;Technopreneur;5;21;2;18;16;0;11;3;17;3;1;3;2;2;No;Travel_Frequently;4
+718;2044;Maya Wati Ramadhan;Female;Sidoarjo;27;Married;16;Technology;Product Manager;1;4;9;2;2;2;2;3;14;3;3;2;2;2;No;Travel_Rarely;3
+719;2045;Gita Pratama Setiawan;Female;Blitar;45;Married;23;Data;Product Manager;2;9;1;9;8;0;8;3;15;3;4;1;2;3;Yes;Non-Travel;3
+720;2046;Kartika Saputri Kusnadi;Female;Jember;47;Single;4;Data;Product Manager;2;9;1;9;0;0;7;3;17;3;4;4;0;3;Yes;Travel_Rarely;3
+721;2048;Hadi Setiawan;Male;Lamongan;30;Married;22;Business;Business Analyst;1;7;4;5;2;0;1;3;11;3;1;3;2;2;Yes;Travel_Rarely;3
+722;2049;Prasetyo Santoso Maulana;Male;Gresik;50;Married;24;Data;Business Development;4;22;3;12;11;1;5;3;18;3;4;3;2;4;Yes;Travel_Rarely;3
+723;2051;Kartika Anggraini Santoso;Female;Madiun;38;Married;10;Business;Digital Marketing;1;3;0;2;1;0;2;3;17;3;3;3;0;2;No;Travel_Frequently;2
+724;2052;Kurniawan Hidayat;Male;Kediri;46;Divorced;7;Business;Business Development;3;13;6;8;7;0;7;3;13;3;4;3;3;2;No;Travel_Rarely;3
+725;2053;Lestari Saputri Santoso;Female;Lamongan;24;Divorced;17;Technology;Technopreneur;2;5;1;4;2;3;2;3;15;2;4;3;6;2;No;Travel_Rarely;3
+726;2054;Maya Santoso;Female;Lamongan;35;Divorced;14;Business;Business Analyst;1;5;1;4;2;0;2;4;24;2;3;2;2;4;Yes;Travel_Rarely;1
+727;2055;Budi Anggraini Santoso;Male;Gresik;31;Married;1;Technology;Technopreneur;2;4;1;4;3;0;3;3;12;3;3;1;1;3;No;Travel_Frequently;3
+728;2056;Citra Rahmawati Maulana;Female;Probolinggo;18;Single;5;Technology;Technopreneur;1;0;1;0;0;0;0;3;15;3;2;4;2;4;No;Non-Travel;3
+729;2057;Lestari Santoso Wijaya;Female;Surabaya;54;Married;17;Data;Business Analyst;3;22;8;10;7;0;8;3;11;3;3;3;2;3;No;Travel_Rarely;3
+730;2060;Hadi Wijaya Surya;Male;Jember;35;Divorced;25;Data;Business Analyst;3;16;1;16;10;10;1;3;11;3;3;3;3;3;Yes;Travel_Rarely;2
+731;2061;Dewi Wati Prakoso;Female;Blitar;30;Married;8;Technology;Project Manager;3;9;0;8;7;1;7;;12;4;2;1;4;3;Yes;Travel_Rarely;2
+732;2062;Gilang Saputra Setiawan;Male;Sidoarjo;20;Single;11;Business;Business Analyst;1;1;1;1;0;0;0;;15;2;4;1;2;1;Yes;Travel_Rarely;3
+733;2064;Jihan Santoso;Female;Madiun;30;Single;5;Data;Business Analyst;1;4;0;3;2;1;2;;17;3;2;2;3;1;No;Travel_Frequently;3
+734;2065;Nadia Santoso;Female;Jember;26;Married;2;Technology;Project Manager;2;8;1;8;7;1;3;3;12;4;4;4;2;2;No;Travel_Rarely;3
+735;2068;Kurniawan Saputri Hidayat;Male;Kediri;34;Married;8;Technology;Project Manager;2;6;2;4;3;1;2;3;12;4;2;3;3;1;No;Travel_Rarely;4
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;46;;;;;;;;;;;;;;;;;;;;;;;
+;;;96;;;;;;;;;;;;;;;;;;;;;;;
+;;;58;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;200;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;
